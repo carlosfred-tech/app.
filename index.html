@@ -616,6 +616,10 @@ textarea.pf-inp{resize:vertical;min-height:90px}
 .btn-mn{padding:13px 34px;background:var(--inp);color:var(--tx1);border:2px solid var(--bdr);border-radius:12px;font-size:13px;font-weight:800;cursor:pointer;transition:all .2s}
 .btn-mn:hover{background:var(--bdr)}
 
+/* ── LIVE SYNC BADGE ── */
+.live-sync-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(22,163,74,.12);border:1px solid rgba(22,163,74,.28);color:var(--green);padding:5px 12px;border-radius:50px;font-size:10px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 1.5s ease-in-out infinite;flex-shrink:0}
+
 /* ── TOAST ── */
 .tw{position:fixed;bottom:clamp(20px,4vw,32px);right:clamp(14px,3vw,24px);z-index:9999;display:flex;flex-direction:column;gap:10px}
 .toast{background:var(--nav);color:#fff;padding:14px 20px;border-radius:14px;display:flex;align-items:center;gap:11px;font-size:13px;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.35);animation:slideUp .38s ease;border-left:4px solid var(--gold2);max-width:320px}
@@ -1068,7 +1072,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       </div>
     </div>
     <div class="footer-bot">
-      <div class="footer-bot-txt">© 2025 <b>KabiangaMarket</b> · University of Kabianga · All Rights Reserved</div>
+      <div class="footer-bot-txt">© 2026 <b>KabiangaMarket</b> · University of Kabianga · All Rights Reserved</div>
       <div class="ft-social-icons">
         <a class="ft-social-icon" href="https://wa.me/254753558196" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         <a class="ft-social-icon" href="tel:+25475358196" title="Call"><i class="fas fa-phone-alt"></i></a>
@@ -1090,7 +1094,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <h2 class="m-title">Welcome<br><em>Back!</em></h2>
       <p class="m-sub">Sign in to browse hundreds of affordable second-hand deals from UoK students and village sellers.</p>
       <div class="m-chips"><span class="m-chip">📚 Textbooks</span><span class="m-chip">👗 Clothing</span><span class="m-chip">📱 Electronics</span><span class="m-chip">🛋️ Furniture</span></div>
-      <div class="m-copy">© 2025 KabiangaMarket · University of Kabianga</div>
+      <div class="m-copy">© 2026 KabiangaMarket · University of Kabianga</div>
     </div>
     <div class="auth-panel">
       <button class="auth-back" onclick="nav('land')"><i class="fas fa-arrow-left"></i> Back to Home</button>
@@ -1133,7 +1137,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
             <i class="fas fa-chevron-right" style="font-size:10px;color:var(--tx4)"></i>
           </button>
         </div>
-        <div class="af-copy">© 2025 <b>KabiangaMarket</b> · University of Kabianga</div>
+        <div class="af-copy">© 2026 <b>KabiangaMarket</b> · University of Kabianga</div>
       </div>
     </div>
   </div>
@@ -1150,7 +1154,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <h2 class="m-title">Join the<br><em>Community!</em></h2>
       <p class="m-sub">Create your free account and start buying or selling affordable second-hand items today.</p>
       <div class="m-chips"><span class="m-chip">🎓 Students</span><span class="m-chip">🏡 Villages</span><span class="m-chip">♻️ Sustainable</span><span class="m-chip">💰 Affordable</span></div>
-      <div class="m-copy">© 2025 KabiangaMarket · University of Kabianga</div>
+      <div class="m-copy">© 2026 KabiangaMarket · University of Kabianga</div>
     </div>
     <div class="auth-panel">
       <button class="auth-back" onclick="nav('login')"><i class="fas fa-arrow-left"></i> Back</button>
@@ -1202,7 +1206,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
           </button>
         </div>
         <button class="btn-auth" onclick="doRegister()">Create Account <i class="fas fa-user-plus"></i></button>
-        <div class="af-copy">© 2025 <b>KabiangaMarket</b> · University of Kabianga</div>
+        <div class="af-copy">© 2026 <b>KabiangaMarket</b> · University of Kabianga</div>
       </div>
     </div>
   </div>
@@ -1219,7 +1223,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <h2 class="m-title">Reset Your<br><em>Password</em></h2>
       <p class="m-sub">Reset your password quickly and securely.</p>
       <div class="m-chips"><span class="m-chip">🔒 Secure</span><span class="m-chip">⚡ Quick</span></div>
-      <div class="m-copy">© 2025 KabiangaMarket · University of Kabianga</div>
+      <div class="m-copy">© 2026 KabiangaMarket · University of Kabianga</div>
     </div>
     <div class="auth-panel">
       <button class="auth-back" onclick="nav('login')"><i class="fas fa-arrow-left"></i> Back</button>
@@ -1268,6 +1272,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <button class="d-tab" onclick="swTab('analytics',this)" id="dt-analytics"><i class="fas fa-chart-bar"></i> Analytics</button>
     </div>
     <div class="d-r">
+      <div class="live-sync-badge" title="Live data synced across all devices"><span class="live-dot"></span>Live</div>
       <div class="d-ava" id="d-ava">JM</div>
       <button class="btn-lo" onclick="openModal('lo-modal')"><i class="fas fa-sign-out-alt"></i></button>
     </div>
@@ -1438,9 +1443,10 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <button class="a-tab" onclick="swAdminTab('items',this)"><i class="fas fa-boxes"></i> Items</button>
       <button class="a-tab" onclick="swAdminTab('users',this)"><i class="fas fa-users"></i> Users</button>
       <button class="a-tab" onclick="swAdminTab('receipts',this)"><i class="fas fa-receipt"></i> Receipts</button>
+      <button class="a-tab" onclick="swAdminTab('activity',this)"><i class="fas fa-broadcast-tower"></i> Live Activity</button>
     </div>
     <div class="d-r">
-      <span style="font-size:12px;color:rgba(255,255,255,.4);margin-right:8px">admin@kabianga.ac.ke</span>
+      <span style="font-size:12px;color:rgba(255,255,255,.4);margin-right:8px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1677727b7f78567d77747f77787177387775387d73">[email&#160;protected]</a></span>
       <button class="btn-lo" onclick="doAdminLogout()"><i class="fas fa-sign-out-alt"></i></button>
     </div>
   </nav>
@@ -1458,16 +1464,6 @@ textarea.pf-inp{resize:vertical;min-height:90px}
         <div class="admin-kpi"><div class="akpi-ico">🧾</div><div class="akpi-v" id="akpi-receipts">0</div><div class="akpi-l">Receipts Generated</div></div>
         <div class="admin-kpi"><div class="akpi-ico">💰</div><div class="akpi-v" id="akpi-revenue">KSh 0</div><div class="akpi-l">Total Turnover</div></div>
       </div>
-      <div style="margin-top:28px">
-        <div style="font-size:16px;font-weight:800;color:var(--tx1);margin-bottom:14px">📋 Recent Listings</div>
-        <div class="an-table">
-          <div class="t-head"><div>Item</div><div>Seller</div><div>Price</div><div>Status</div></div>
-          <div id="admin-recent-table"></div>
-        </div>
-      </div>
-      <div style="margin-top:20px">
-        <button class="btn-approve" onclick="adminBroadcast()" style="margin-right:10px"><i class="fas fa-bullhorn"></i> Broadcast Message</button>
-      </div>
     </div>
   </div>
 
@@ -1481,7 +1477,7 @@ textarea.pf-inp{resize:vertical;min-height:90px}
         <button class="af-filter" onclick="filterAdminItems('pending',this)">⏳ Pending</button>
         <button class="af-filter" onclick="filterAdminItems('approved',this)">✅ Approved</button>
         <button class="af-filter" onclick="filterAdminItems('sold',this)">🏷️ Sold</button>
-        <input class="af-search" id="admin-search" placeholder="Search items…" oninput="renderAdminItemsFiltered()">
+        <input class="af-search" id="admin-search" placeholder="Search items…" oninput="renderAdminItems()">
       </div>
       <div class="admin-items-list" id="admin-items-list"></div>
     </div>
@@ -1510,94 +1506,409 @@ textarea.pf-inp{resize:vertical;min-height:90px}
       <div class="admin-receipts-list" id="admin-receipts-list"></div>
     </div>
   </div>
+
+  <!-- ADMIN LIVE ACTIVITY TAB -->
+  <div class="a-tc" id="atc-activity">
+    <div class="admin-area">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:6px">
+        <div>
+          <h1 class="admin-h1">📡 Live Activity Feed</h1>
+          <p class="admin-sub" style="margin-bottom:0">Real-time monitoring of all user actions across every device. Auto-refreshes every 5 seconds.</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <div id="live-indicator" style="display:flex;align-items:center;gap:7px;background:rgba(22,163,74,.1);border:1px solid rgba(22,163,74,.3);padding:8px 16px;border-radius:50px;font-size:12px;font-weight:700;color:var(--green)">
+            <span style="width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;animation:pulse 1.5s ease-in-out infinite"></span> LIVE
+          </div>
+          <button onclick="renderAdminActivity()" style="padding:9px 18px;background:var(--inp);border:1.5px solid var(--bdr);border-radius:10px;font-size:12px;font-weight:700;cursor:pointer;color:var(--tx1);transition:all .2s" onmouseover="this.style.background='var(--bdr)'" onmouseout="this.style.background='var(--inp)'">
+            <i class="fas fa-sync-alt"></i> Refresh
+          </button>
+          <button onclick="clearActivityLog()" style="padding:9px 18px;background:rgba(220,38,38,.08);border:1.5px solid rgba(220,38,38,.25);border-radius:10px;font-size:12px;font-weight:700;cursor:pointer;color:var(--red);transition:all .2s" onmouseover="this.style.background='var(--red)';this.style.color='#fff'" onmouseout="this.style.background='rgba(220,38,38,.08)'">
+            <i class="fas fa-trash"></i> Clear Log
+          </button>
+        </div>
+      </div>
+      <!-- Activity KPIs -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-bottom:24px" id="activity-kpis">
+        <div style="background:var(--card);border:1px solid var(--bdr);border-radius:var(--r2);padding:18px;text-align:center">
+          <div style="font-size:28px;font-weight:800;color:var(--g4)" id="act-kpi-users">—</div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:4px;text-transform:uppercase;letter-spacing:.8px">Registered Users</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--bdr);border-radius:var(--r2);padding:18px;text-align:center">
+          <div style="font-size:28px;font-weight:800;color:var(--gold)" id="act-kpi-pending">—</div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:4px;text-transform:uppercase;letter-spacing:.8px">Pending Users</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--bdr);border-radius:var(--r2);padding:18px;text-align:center">
+          <div style="font-size:28px;font-weight:800;color:var(--blue)" id="act-kpi-items">—</div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:4px;text-transform:uppercase;letter-spacing:.8px">Total Items</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--bdr);border-radius:var(--r2);padding:18px;text-align:center">
+          <div style="font-size:28px;font-weight:800;color:var(--purple)" id="act-kpi-orders">—</div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:4px;text-transform:uppercase;letter-spacing:.8px">Total Orders</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px" id="admin-activity-list">
+        <div style="text-align:center;padding:40px;color:var(--tx3)"><i class="fas fa-spinner fa-spin" style="font-size:24px"></i></div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- ══════════════════════════════════════════════════
      JAVASCRIPT — COMPLETE SYSTEM
 ══════════════════════════════════════════════════ -->
-<script>
 
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 /* ═══════════════════════════════════════════════════════════════
-   KabiangaMarket — Full API Client + Complete UI System
-   Single HTML file — connects to Flask/MySQL backend
-   All data is real-time, shared across ALL devices & networks
-═══════════════════════════════════════════════════════════════ */
 
-/* ════════════════════════════════════
-   API CLIENT — replaces localStorage
-════════════════════════════════════ */
-const API_BASE = window.location.origin + '/api';
+/* ══════════════════════════════════════════
+   API CONFIGURATION — change BASE_URL for production
+══════════════════════════════════════════ */
+const API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? 'http://localhost:5000/api'
+  : '/api';   // same-origin in production (nginx proxy)
 
-async function apiFetch(path, options = {}) {
-  const url = API_BASE + path;
-  const config = {
-    credentials: 'include',
-    headers: { 'Content-Type': 'application/json' },
-    ...options
-  };
-  if (config.body && typeof config.body === 'object') {
-    config.body = JSON.stringify(config.body);
-  }
+/* ──────────────────────────────────────────
+   TOKEN STORAGE (httpOnly cookie preferred in prod;
+   localStorage used here for SPA compatibility)
+────────────────────────────────────────── */
+const Token = {
+  set(access, refresh) {
+    localStorage.setItem('kbm_access',  access);
+    localStorage.setItem('kbm_refresh', refresh || '');
+  },
+  get()     { return localStorage.getItem('kbm_access')  || ''; },
+  getRefresh(){ return localStorage.getItem('kbm_refresh') || ''; },
+  clear()   { localStorage.removeItem('kbm_access'); localStorage.removeItem('kbm_refresh'); }
+};
+
+/* ──────────────────────────────────────────
+   API CLIENT
+────────────────────────────────────────── */
+const Api = {
+  _refreshing: false,
+
+  async _req(method, path, body, retry = true) {
+    const headers = { 'Content-Type': 'application/json' };
+    const tok = Token.get();
+    if (tok) headers['Authorization'] = `Bearer ${tok}`;
+
+    const opts = { method, headers };
+    if (body !== undefined) opts.body = JSON.stringify(body);
+
+    let res;
+    try {
+      res = await fetch(API_BASE + path, opts);
+    } catch (e) {
+      console.warn('[API] Network error — falling back to localStorage', e);
+      return null;   // caller handles null = offline
+    }
+
+    // Auto-refresh expired access token
+    if (res.status === 401 && retry && Token.getRefresh()) {
+      if (!this._refreshing) {
+        this._refreshing = true;
+        const rr = await fetch(API_BASE + '/auth/refresh', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${Token.getRefresh()}`
+          }
+        });
+        this._refreshing = false;
+        if (rr.ok) {
+          const rd = await rr.json();
+          Token.set(rd.data.access_token, Token.getRefresh());
+          return this._req(method, path, body, false);
+        } else {
+          Token.clear();
+          return null;
+        }
+      }
+    }
+
+    const json = await res.json().catch(() => ({}));
+    return { ok: res.ok, status: res.status, ...json };
+  },
+
+  get(path)         { return this._req('GET',    path); },
+  post(path, body)  { return this._req('POST',   path, body); },
+  put(path, body)   { return this._req('PUT',    path, body); },
+  del(path)         { return this._req('DELETE', path); },
+};
+
+/* ──────────────────────────────────────────
+   ONLINE / OFFLINE STATE
+────────────────────────────────────────── */
+let _backendOnline = false;
+async function checkBackend() {
   try {
-    const res = await fetch(url, config);
-    const data = await res.json().catch(() => ({}));
-    return { ok: res.ok, status: res.status, data };
-  } catch (e) {
-    return { ok: false, status: 0, data: { error: 'Network error — check connection' } };
+    const r = await fetch(API_BASE + '/health', { signal: AbortSignal.timeout(3000) });
+    _backendOnline = r.ok;
+  } catch { _backendOnline = false; }
+  if (!_backendOnline) {
+    console.info('[API] Backend offline — using localStorage fallback');
   }
 }
+checkBackend();
 
-const API = {
-  register:      (b) => apiFetch('/auth/register',        { method:'POST', body:b }),
-  login:         (b) => apiFetch('/auth/login',           { method:'POST', body:b }),
-  logout:        ()  => apiFetch('/auth/logout',          { method:'POST' }),
-  me:            ()  => apiFetch('/auth/me'),
-  resetPassword: (b) => apiFetch('/auth/reset-password',  { method:'POST', body:b }),
-
-  getItems:      (p) => apiFetch('/items' + (p ? '?'+new URLSearchParams(p) : '')),
-  getItem:       (id)=> apiFetch(`/items/${id}`),
-  postItem:      (b) => apiFetch('/items',                { method:'POST', body:b }),
-  deleteItem:    (id)=> apiFetch(`/items/${id}`,          { method:'DELETE' }),
-
-  getCart:       ()  => apiFetch('/cart'),
-  addToCart:     (b) => apiFetch('/cart',                 { method:'POST', body:b }),
-  removeFromCart:(id)=> apiFetch(`/cart/${id}`,           { method:'DELETE' }),
-
-  checkout:      (b) => apiFetch('/orders',               { method:'POST', body:b }),
-  getOrders:     ()  => apiFetch('/orders'),
-
-  getMessages:   (id)=> apiFetch(`/messages/${id}`),
-  sendMessage:   (b) => apiFetch('/messages',             { method:'POST', body:b }),
-
-  admin: {
-    getStats:    ()  => apiFetch('/admin/stats'),
-    getUsers:    (s) => apiFetch('/admin/users'+(s&&s!=='all'?`?status=${s}`:'')),
-    approveUser: (id)=> apiFetch(`/admin/users/${id}/approve`, { method:'POST' }),
-    rejectUser:  (id)=> apiFetch(`/admin/users/${id}/reject`,  { method:'POST' }),
-    deleteUser:  (id)=> apiFetch(`/admin/users/${id}`,         { method:'DELETE' }),
-    getItems:    (s) => apiFetch('/admin/items'+(s&&s!=='all'?`?status=${s}`:'')),
-    approveItem: (id)=> apiFetch(`/admin/items/${id}/approve`, { method:'POST' }),
-    rejectItem:  (id)=> apiFetch(`/admin/items/${id}/reject`,  { method:'POST' }),
-    deleteItem:  (id)=> apiFetch(`/admin/items/${id}`,         { method:'DELETE' }),
-    getOrders:   ()  => apiFetch('/admin/orders'),
-    broadcast:   (b) => apiFetch('/admin/broadcast',           { method:'POST', body:b }),
+/* ══════════════════════════════════════════
+   OAUTH SOCIAL LOGIN HELPERS
+   These redirect to real OAuth provider URLs.
+   Configure your OAuth app credentials in .env
+══════════════════════════════════════════ */
+const OAUTH = {
+  google: {
+    authUrl: 'https://accounts.google.com/o/oauth2/v2/auth',
+    clientId: '',   // fill from your Google Cloud Console
+    scope: 'openid email profile',
+    redirect: window.location.origin + '/oauth/callback/google'
+  },
+  facebook: {
+    authUrl: 'https://www.facebook.com/v19.0/dialog/oauth',
+    clientId: '',   // fill from Facebook Developers
+    scope: 'email,public_profile',
+    redirect: window.location.origin + '/oauth/callback/facebook'
+  },
+  github: {
+    authUrl: 'https://github.com/login/oauth/authorize',
+    clientId: '',   // fill from GitHub Developer Settings
+    scope: 'read:user user:email',
+    redirect: window.location.origin + '/oauth/callback/github'
+  },
+  twitter: {
+    authUrl: 'https://twitter.com/i/oauth2/authorize',
+    clientId: '',   // fill from Twitter Developer Portal
+    scope: 'tweet.read users.read',
+    redirect: window.location.origin + '/oauth/callback/twitter'
   }
 };
 
-/* ════════════════════════════════════
-   STATE
-════════════════════════════════════ */
-let cart     = [];
-let user     = null;
-let items    = [];
-let activeCat       = 'all';
-let postCat         = 'electronics';
-let chatItemId      = null;
-let adminUserFilter = 'pending';
-let adminItemFilter = 'all';
-let pendingImage    = null;
-let _socialProvider = null;
+function buildOAuthUrl(provider) {
+  const cfg = OAUTH[provider];
+  if (!cfg || !cfg.clientId) return null;
+  const state = btoa(JSON.stringify({ provider, ts: Date.now() }));
+  sessionStorage.setItem('oauth_state', state);
+  const params = new URLSearchParams({
+    client_id:     cfg.clientId,
+    redirect_uri:  cfg.redirect,
+    response_type: 'code',
+    scope:         cfg.scope,
+    state
+  });
+  return cfg.authUrl + '?' + params.toString();
+}
 
+// Handle OAuth callback (if this page is the callback)
+(function handleOAuthCallback() {
+  const urlParams = new URLSearchParams(window.location.search);
+  const code  = urlParams.get('code');
+  const state = urlParams.get('state');
+  if (!code || !state) return;
+  try {
+    const { provider } = JSON.parse(atob(state));
+    const storedState  = sessionStorage.getItem('oauth_state');
+    if (state !== storedState) return;
+    sessionStorage.removeItem('oauth_state');
+    // Exchange code for tokens via backend
+    Api.post('/auth/social/callback', { provider, code }).then(r => {
+      if (r && r.success) {
+        Token.set(r.data.access_token, r.data.refresh_token);
+        const u = r.data.user;
+        if (u.is_admin) {
+          user = u; save(SK.user, u); navToAdmin();
+        } else if (u.status === 'pending') {
+          openModal('pending-approval-modal');
+        } else {
+          user = u; save(SK.user, u); setAvatar(); nav('dash');
+        }
+      }
+      // Clean URL
+      window.history.replaceState({}, '', window.location.pathname);
+    });
+  } catch(e) { console.warn('[OAuth] callback parse error', e); }
+})();
+
+/* ── STORAGE KEYS ── */
+const SK = {
+  items:    'kbm_items',
+  cart:     'kbm_cart',
+  user:     'kbm_user',
+  users:    'kbm_users',
+  receipts: 'kbm_receipts',
+  session:  'kbm_session',
+  activity: 'kbm_activity'
+};
+
+/* ── ADMIN CREDENTIALS ── */
+const ADMIN_EMAIL    = 'ckimeu2023@yahoo.com';
+const ADMIN_PASSWORD = 'Carlkim.10.02';
+const ADMIN_NAME     = 'KabiangaMarket Admin';
+
+/* ══════════════════════════════════════════
+   SHARED PERSISTENT STORAGE (cross-device)
+   items, users, receipts are SHARED (all devices see same data)
+   cart, session, user are LOCAL (device-specific)
+══════════════════════════════════════════ */
+const SharedStore = {
+  async get(key) {
+    try {
+      const r = await window.storage.get(key, true);
+      if (r && r.value) return JSON.parse(r.value);
+    } catch(e) {}
+    return null;
+  },
+  async set(key, val) {
+    try { await window.storage.set(key, JSON.stringify(val), true); } catch(e) {}
+  },
+  async list(prefix) {
+    try {
+      const r = await window.storage.list(prefix, true);
+      return r ? r.keys : [];
+    } catch(e) { return []; }
+  }
+};
+
+/* Keep localStorage for device-local data only */
+function saveLocal(key, val){ try{ localStorage.setItem(key, JSON.stringify(val)); }catch(e){} }
+function loadLocal(key, def){
+  try{
+    const v = localStorage.getItem(key);
+    if(v != null) return JSON.parse(v);
+  }catch(e){}
+  return def;
+}
+
+/* Backward-compat: save() still used for cart/session (local) */
+function save(key, val){
+  if(key === SK.cart || key === SK.session || key === SK.user){
+    saveLocal(key, val);
+  } else {
+    // shared — async fire-and-forget
+    SharedStore.set(key, val);
+    saveLocal(key, val); // local cache for speed
+  }
+}
+function load(key, def){
+  return loadLocal(key, def);
+}
+
+/* ── Load shared data from persistent store (async) ── */
+async function loadSharedData() {
+  const [sharedItems, sharedUsers, sharedReceipts] = await Promise.all([
+    SharedStore.get(SK.items),
+    SharedStore.get(SK.users),
+    SharedStore.get(SK.receipts)
+  ]);
+
+  if (sharedItems && sharedItems.length > 0) {
+    items = sharedItems;
+    saveLocal(SK.items, items);
+  } else {
+    // First time: seed defaults into shared store
+    await SharedStore.set(SK.items, DEFAULT_ITEMS);
+    items = DEFAULT_ITEMS;
+    saveLocal(SK.items, items);
+  }
+
+  if (sharedUsers && sharedUsers.length >= 0) {
+    users = sharedUsers;
+    saveLocal(SK.users, users);
+  }
+
+  if (sharedReceipts && sharedReceipts.length >= 0) {
+    receipts = sharedReceipts;
+    saveLocal(SK.receipts, receipts);
+  }
+}
+
+/* ── Activity log for admin monitoring ── */
+async function logActivity(type, detail, userEmail) {
+  try {
+    let log = await SharedStore.get(SK.activity) || [];
+    log.unshift({
+      id: Date.now(),
+      type,
+      detail,
+      userEmail: userEmail || 'anonymous',
+      device: navigator.userAgent.includes('Mobile') ? '📱 Mobile' : '💻 Desktop',
+      ts: new Date().toLocaleString('en-KE')
+    });
+    log = log.slice(0, 100); // keep last 100 events
+    await SharedStore.set(SK.activity, log);
+  } catch(e) {}
+}
+
+/* ── Auto-refresh shared data for all users ── */
+let _refreshInterval = null;
+function startAutoRefresh(isAdmin) {
+  if (_refreshInterval) clearInterval(_refreshInterval);
+  _refreshInterval = setInterval(async () => {
+    const [sharedItems, sharedUsers, sharedReceipts] = await Promise.all([
+      SharedStore.get(SK.items),
+      SharedStore.get(SK.users),
+      SharedStore.get(SK.receipts)
+    ]);
+    if (sharedItems) { items = sharedItems; saveLocal(SK.items, items); }
+    if (sharedUsers) { users = sharedUsers; saveLocal(SK.users, users); }
+    if (sharedReceipts) { receipts = sharedReceipts; saveLocal(SK.receipts, receipts); }
+
+    // Refresh UI based on current context
+    const dash = document.getElementById('page-dash');
+    if (dash && dash.classList.contains('active')) {
+      renderItems(activeCat, document.getElementById('srch')?.value || '');
+    }
+    const adminEl = document.getElementById('page-admin');
+    if (isAdmin && adminEl && adminEl.classList.contains('active')) {
+      renderAdminDashboard();
+      // Only re-render active tab
+      const activeTab = document.querySelector('.a-tc.on');
+      if (activeTab) {
+        const tabId = activeTab.id;
+        if (tabId === 'atc-items')    renderAdminItems();
+        if (tabId === 'atc-users')    renderAdminUsers();
+        if (tabId === 'atc-receipts') renderAdminReceipts();
+        if (tabId === 'atc-activity') renderAdminActivity();
+      }
+    }
+  }, isAdmin ? 5000 : 15000); // admin refreshes every 5s, users every 15s
+}
+function stopAutoRefresh() {
+  if (_refreshInterval) { clearInterval(_refreshInterval); _refreshInterval = null; }
+}
+
+/* ── DEFAULT ITEMS (pre-approved seed data) ── */
+const DEFAULT_ITEMS = [
+  {id:1,name:'Samsung Galaxy A12',price:8500,loc:'UoK Hostel A',phone:'0712 345 678',cat:'electronics',emoji:'📱',desc:'64GB, charger included. Minor back scratch. Works perfectly.',isNew:false,image:null,status:'approved',seller:'James Mwangi',sellerEmail:'james@kabianga.ac.ke',postedAt:'2025-01-10'},
+  {id:2,name:'Introduction to Programming',price:350,loc:'UoK Library',phone:'0723 456 789',cat:'books',emoji:'📚',desc:'2nd year CS textbook. Minimal highlighting. Great condition.',isNew:false,image:null,status:'approved',seller:'Amina Wanjiku',sellerEmail:'amina@kabianga.ac.ke',postedAt:'2025-01-12'},
+  {id:3,name:'Ladies Denim Jacket',price:600,loc:'Village Market',phone:'0734 567 890',cat:'clothing',emoji:'👗',desc:'Size M. Worn 3 times. Excellent condition.',isNew:true,image:null,status:'approved',seller:'Grace Achieng',sellerEmail:'grace@kabianga.ac.ke',postedAt:'2025-01-14'},
+  {id:4,name:'Study Table & Chair',price:1800,loc:'UoK Off-Campus',phone:'0745 678 901',cat:'furniture',emoji:'🛋️',desc:'Sturdy wooden table with matching chair. Perfect for hostel.',isNew:false,image:null,status:'approved',seller:'Kevin Omondi',sellerEmail:'kevin@kabianga.ac.ke',postedAt:'2025-01-15'},
+  {id:5,name:'Infinix Hot 11 – 128GB',price:7200,loc:'Kabianga Town',phone:'0756 789 012',cat:'electronics',emoji:'📱',desc:'4GB RAM, great battery. Comes with earphones.',isNew:true,image:null,status:'approved',seller:'Mary Njoki',sellerEmail:'mary@kabianga.ac.ke',postedAt:'2025-01-16'},
+  {id:6,name:'Business Management Text',price:400,loc:'UoK Hostel B',phone:'0767 890 123',cat:'books',emoji:'📖',desc:'4th edition. No writing inside. Very clean.',isNew:false,image:null,status:'approved',seller:'Peter Kamau',sellerEmail:'peter@kabianga.ac.ke',postedAt:'2025-01-17'},
+  {id:7,name:"Men's Running Shoes Sz42",price:900,loc:'UoK Sports Complex',phone:'0778 901 234',cat:'clothing',emoji:'👟',desc:'Nike Air Max. Used twice. Clean soles.',isNew:false,image:null,status:'approved',seller:'David Otieno',sellerEmail:'david@kabianga.ac.ke',postedAt:'2025-01-18'},
+  {id:8,name:'Electric Kettle 1.7L',price:750,loc:'Village Near UoK Gate',phone:'0789 012 345',cat:'household',emoji:'☕',desc:'Works perfectly. Minor paint chip on handle.',isNew:true,image:null,status:'approved',seller:'Susan Chebet',sellerEmail:'susan@kabianga.ac.ke',postedAt:'2025-01-19'},
+  {id:9,name:'HP 250 G8 Laptop',price:28000,loc:'UoK ICT Block',phone:'0790 123 456',cat:'electronics',emoji:'💻',desc:'Core i5, 8GB RAM, 256GB SSD.',isNew:false,image:null,status:'approved',seller:'John Kipchoge',sellerEmail:'john@kabianga.ac.ke',postedAt:'2025-01-20'},
+  {id:10,name:'Single Foam Mattress',price:2200,loc:'UoK Off-Campus Rooms',phone:'0701 234 567',cat:'furniture',emoji:'🛏️',desc:'4-inch foam. Clean, no stains. Hostel-ready.',isNew:false,image:null,status:'approved',seller:'Faith Wangui',sellerEmail:'faith@kabianga.ac.ke',postedAt:'2025-01-21'},
+  {id:11,name:'Adidas Football Size 5',price:450,loc:'UoK Sports Grounds',phone:'0712 456 789',cat:'other',emoji:'⚽',desc:'Match ball. Slightly used. Holds air perfectly.',isNew:true,image:null,status:'approved',seller:'Victor Maina',sellerEmail:'victor@kabianga.ac.ke',postedAt:'2025-01-22'},
+  {id:12,name:'Ramtons 2-Burner Cooker',price:3500,loc:'Village Area',phone:'0723 567 890',cat:'household',emoji:'🍳',desc:'Comes with regulator & pipe. Works well.',isNew:false,image:null,status:'approved',seller:'Ruth Auma',sellerEmail:'ruth@kabianga.ac.ke',postedAt:'2025-01-23'},
+];
+
+/* ── STATE ── (will be populated async from shared store) ── */
+let items    = loadLocal(SK.items, DEFAULT_ITEMS);
+let cart     = loadLocal(SK.cart, []);
+let user     = loadLocal(SK.user, null);
+let users    = loadLocal(SK.users, []);
+let receipts = loadLocal(SK.receipts, []);
+
+let activeCat           = 'all';
+let postCat             = 'electronics';
+let chatItemId          = null;
+let chatHistories       = {};
+let adminUserFilter     = 'pending';
+let adminItemFilter     = 'all';
+let pendingImage        = null;
+let _socialLoginProvider = null;
+
+/* ── CATEGORY DATA ── */
 const catBg = {
   electronics:'linear-gradient(135deg,#dbeafe,#bfdbfe)',
   books:'linear-gradient(135deg,#fef9c3,#fde68a)',
@@ -1610,322 +1921,707 @@ const catBg = {
 };
 const catEmoji = {electronics:'📱',books:'📚',clothing:'👗',furniture:'🛋️',household:'🏠',sports:'⚽',food:'🍱',other:'🎒'};
 const autoReplies = [
-  'Hi! Yes, still available 😊','Condition is very good, barely used.',
-  'Can meet at UoK main gate — 3pm okay?','Price negotiable — what\'s your offer?',
-  'Can deliver to your hostel!','Comes with all original accessories.',
-  'Bought last semester, works perfectly.','Can meet tomorrow if that works?',
-  'Payment on delivery is fine.','Call me on the number listed! 📞'
+  'Hi! Yes, still available 😊',
+  'Condition is very good, barely used.',
+  'Can meet at UoK main gate — 3pm okay?',
+  'Price negotiable — what\'s your offer?',
+  'Can deliver to your hostel!',
+  'Comes with all original accessories.',
+  'Bought last semester, works perfectly.',
+  'Can meet tomorrow if that works?',
+  'Payment on delivery is fine.',
+  'Call me on the number listed! 📞'
 ];
 
-/* ════════════════════════════════════
-   HELPERS
-════════════════════════════════════ */
-const $  = id => document.getElementById(id);
-const $$ = sel => document.querySelectorAll(sel);
+/* ══════════════════════════════════════════
+   NAVIGATION
+══════════════════════════════════════════ */
+function nav(pg){
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const el = document.getElementById('page-' + pg);
+  if(el) el.classList.add('active');
+  else document.getElementById('page-land').classList.add('active');
+  window.scrollTo(0,0);
+  if(pg === 'dash'){ setGreeting(); renderItems(); updBadge(); }
+}
 
-function toast(msg, type='') {
-  const tw = $('tw');
-  const t  = document.createElement('div');
+function navAdmin(){ nav('admin-login'); }
+
+async function loadAdminData(){
+  if(!_backendOnline) return;
+  try {
+    const [dash, usersR, itemsR, ordersR] = await Promise.all([
+      Api.get('/admin/dashboard'),
+      Api.get('/admin/users'),
+      Api.get('/admin/items'),
+      Api.get('/admin/orders'),
+    ]);
+    if(usersR && usersR.success) {
+      // Merge API users into local users array
+      users = usersR.data.users.map(u => ({
+        id: u.id, name: u.name, email: u.email,
+        status: u.status, isAdmin: u.is_admin,
+        registeredAt: u.registered_at,
+        socialProvider: u.social_provider
+      }));
+      save(SK.users, users);
+    }
+    if(itemsR && itemsR.success) {
+      const apiItems = itemsR.data.items.map(i => ({
+        id: i.id, name: i.title, price: i.price,
+        loc: i.location || 'UoK', cat: i.category_slug || 'other',
+        emoji: catEmoji[i.category_slug] || '📦',
+        desc: i.description || '', status: 'approved',
+        seller: i.seller_name, image: i.image_url || null,
+        isNew: false, isSold: !!i.is_sold
+      }));
+      items = apiItems;
+      save(SK.items, items);
+    }
+    if(ordersR && ordersR.success) {
+      receipts = ordersR.data.orders.map(o => ({
+        id: o.receipt_code, buyer: o.buyer_name,
+        buyerEmail: o.buyer_email, total: parseFloat(o.total_amount),
+        date: o.created_at.split('T')[0] || o.created_at.split(' ')[0],
+        time: ''
+      }));
+      save(SK.receipts, receipts);
+    }
+    if(dash && dash.success) {
+      const s = dash.data.stats;
+      // Update admin KPIs if elements exist
+      const kpiMap = {
+        'adm-kpi-users': s.total_users,
+        'adm-kpi-pending': s.pending_users,
+        'adm-kpi-items': s.total_items,
+        'adm-kpi-revenue': 'KSh ' + Number(s.total_revenue||0).toLocaleString()
+      };
+      Object.entries(kpiMap).forEach(([id, val]) => {
+        const el = document.getElementById(id);
+        if(el) el.textContent = val;
+      });
+    }
+  } catch(e) { console.warn('[API] loadAdminData error', e); }
+}
+
+async function loadDashboardData(){
+  if(!_backendOnline) return;
+  try {
+    const r = await Api.get('/items?per_page=50');
+    if(r && r.success) {
+      const apiItems = r.data.items.map(i => ({
+        id: i.id, name: i.title, price: i.price,
+        loc: i.location || 'UoK',
+        cat: i.category_slug || 'other',
+        emoji: catEmoji[i.category_slug] || '📦',
+        desc: i.description || '', status: 'approved',
+        seller: i.seller_name, image: i.image_url || null,
+        isNew: false
+      }));
+      // Merge: keep local items not on server + server items
+      const serverIds = new Set(apiItems.map(i => i.id));
+      const localOnly = items.filter(i => !serverIds.has(i.id) && i.status==='approved');
+      items = [...apiItems, ...localOnly];
+      save(SK.items, items);
+    }
+    // Also load cart from API
+    const cr = await Api.get('/cart');
+    if(cr && cr.success) {
+      cart = cr.data.items.map(ci => ({
+        id: ci.item_id, qty: ci.quantity,
+        name: ci.title, price: ci.price,
+        loc: ci.location, image: ci.image_url
+      }));
+      save(SK.cart, cart);
+    }
+  } catch(e) { console.warn('[API] loadDashboardData error', e); }
+}
+
+function navToAdmin(){
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-admin').classList.add('active');
+  window.scrollTo(0,0);
+  loadAdminData().then(() => {
+    renderAdminDashboard();
+    renderAdminItems();
+    renderAdminUsers();
+    renderAdminReceipts();
+  });
+}
+
+/* ══════════════════════════════════════════
+   SESSION RESTORE
+══════════════════════════════════════════ */
+async function initPage(){
+  nav('land');
+
+  // Load shared data from persistent store (cross-device)
+  await loadSharedData();
+
+  // Check if we have a valid JWT token (backend session)
+  const tok = Token.get();
+  if(tok && _backendOnline) {
+    const r = await Api.get('/me');
+    if(r && r.success) {
+      const u = r.data;
+      save(SK.user, u);
+      user = u;
+      if(u.is_admin || u.isAdmin) {
+        loadAdminData().then(() => { navToAdmin(); startAutoRefresh(true); });
+      } else if(u.status === 'approved') {
+        setAvatar();
+        loadDashboardData().then(() => { nav('dash'); startAutoRefresh(false); });
+      }
+      return;
+    } else {
+      Token.clear();
+    }
+  }
+
+  // Fallback: localStorage session
+  const session = loadLocal(SK.session, null);
+  if(session && session.email){
+    if(session.isAdmin){
+      user = { name: ADMIN_NAME, email: ADMIN_EMAIL, isAdmin: true };
+      saveLocal(SK.user, user);
+      navToAdmin();
+      startAutoRefresh(true);
+    } else {
+      const savedUser = users.find(u => u.email === session.email);
+      if(savedUser && savedUser.status === 'approved'){
+        user = savedUser;
+        saveLocal(SK.user, user);
+        setAvatar();
+        nav('dash');
+        startAutoRefresh(false);
+      } else {
+        clearSession();
+      }
+    }
+  }
+}
+
+function clearSession(){
+  saveLocal(SK.session, null);
+  saveLocal(SK.user, null);
+  Token.clear();
+  user = null;
+  stopAutoRefresh();
+}
+
+function saveSession(u){
+  saveLocal(SK.session, { email: u.email, isAdmin: !!u.isAdmin, ts: Date.now() });
+  saveLocal(SK.user, u);
+  user = u;
+}
+
+/* ══════════════════════════════════════════
+   TOAST
+══════════════════════════════════════════ */
+function toast(msg, type=''){
+  const tw = document.getElementById('tw');
+  if(!tw) return;
+  const t = document.createElement('div');
   t.className = 'toast' + (type ? ' '+type : '');
-  const icons = {suc:'✅',err:'❌',warn:'⚠️',info:'ℹ️'};
+  const icons = {suc:'✅', err:'❌', warn:'⚠️', info:'ℹ️'};
   t.innerHTML = `<span class="ti">${icons[type]||'💬'}</span><span>${msg}</span>`;
   tw.appendChild(t);
   setTimeout(() => t.remove(), 3800);
 }
 
-function showErr(id, msg) {
-  const e = $(id);
-  if(e){ e.innerHTML = '<i class="fas fa-exclamation-circle"></i> '+msg; e.classList.add('show'); }
+/* ══════════════════════════════════════════
+   HELPERS
+══════════════════════════════════════════ */
+function showErr(id, msg){
+  const e = document.getElementById(id);
+  if(e){ e.innerHTML = '<i class="fas fa-exclamation-circle"></i> ' + msg; e.classList.add('show'); }
 }
-function clearErr(id){ $(id)?.classList.remove('show'); }
+function clearErr(id){
+  const e = document.getElementById(id);
+  if(e) e.classList.remove('show');
+}
 function isEmail(e){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
-function openModal(id){ $(id)?.classList.add('open'); }
-function closeModal(id){ $(id)?.classList.remove('open'); }
+function openModal(id){ document.getElementById(id)?.classList.add('open'); }
+function closeModal(id){ document.getElementById(id)?.classList.remove('open'); }
 
 function togPwd(id, el){
-  const inp = $(id); if(!inp) return;
-  const show = inp.type==='password';
+  const inp = document.getElementById(id);
+  if(!inp) return;
+  const show = inp.type === 'password';
   inp.type = show ? 'text' : 'password';
   el.innerHTML = show ? '<i class="fas fa-eye-slash"></i>' : '<i class="fas fa-eye"></i>';
 }
+
 function setGreeting(){
-  const el = $('hh-greet');
+  const el = document.getElementById('hh-greet');
   if(el && user) el.textContent = `Welcome back, ${user.name} 👋`;
 }
+
 function setAvatar(){
-  if(!user?.name) return;
+  if(!user || !user.name) return;
   const ini = user.name.split(' ').slice(0,2).map(n=>n[0]).join('').toUpperCase();
-  const el = $('d-ava'); if(el) el.textContent = ini;
+  const el = document.getElementById('d-ava');
+  if(el) el.textContent = ini;
 }
 
+/* ── Password strength ── */
 function pwdStrFull(val, prefix){
-  const checks = {len:val.length>=8,upper:/[A-Z]/.test(val),num:/[0-9]/.test(val),spec:/[^A-Za-z0-9]/.test(val)};
-  const score  = Object.values(checks).filter(Boolean).length;
+  const checks = {
+    len: val.length >= 8,
+    upper: /[A-Z]/.test(val),
+    num: /[0-9]/.test(val),
+    spec: /[^A-Za-z0-9]/.test(val)
+  };
+  const score = Object.values(checks).filter(Boolean).length;
   const colors = ['','#dc2626','#f97316','#eab308','#16a34a'];
   const labels = ['','Weak','Fair','Good','Strong 💪'];
   for(let i=1;i<=4;i++){
-    const seg = $(`${prefix}-s${i}`);
+    const seg = document.getElementById(`${prefix}-s${i}`);
     if(seg) seg.style.background = i<=score ? colors[score] : 'var(--bdr)';
   }
-  const lbl = $(`${prefix}-lbl`);
-  if(lbl){ lbl.textContent = val?(labels[score]||'Strong 💪'):'Enter a password'; lbl.style.color = val?colors[score]:'var(--tx3)'; }
-  [[`${prefix}-c1`,checks.len],[`${prefix}-c2`,checks.upper],[`${prefix}-c3`,checks.num],[`${prefix}-c4`,checks.spec]].forEach(([id,ok])=>{
-    const el=$(id); if(!el) return;
-    el.classList.toggle('ok',ok);
-    const ic=el.querySelector('i'); if(ic) ic.className=ok?'fas fa-check-circle':'fas fa-circle';
-  });
+  const lbl = document.getElementById(`${prefix}-lbl`);
+  if(lbl){ lbl.textContent = val ? (labels[score]||'Strong 💪') : 'Enter a password'; lbl.style.color = val ? colors[score] : 'var(--tx3)'; }
+  const c = (id,ok) => {
+    const el = document.getElementById(id);
+    if(el){ el.classList.toggle('ok',ok); const ic=el.querySelector('i'); if(ic) ic.className=ok?'fas fa-check-circle':'fas fa-circle'; }
+  };
+  c(`${prefix}-c1`, checks.len);
+  c(`${prefix}-c2`, checks.upper);
+  c(`${prefix}-c3`, checks.num);
+  c(`${prefix}-c4`, checks.spec);
   return score;
 }
-function checkPwdMatch(id1,id2,matchId){
-  const v1=$(id1)?.value, v2=$(id2)?.value, el=$(matchId);
-  if(!el||!v2) return;
-  if(v1===v2&&v2.length>0){ el.innerHTML='<i class="fas fa-check-circle"></i> Passwords match'; el.className='pwd-match match'; }
-  else{ el.innerHTML='<i class="fas fa-times-circle"></i> Passwords do not match'; el.className='pwd-match no-match'; }
-}
 
-/* ════════════════════════════════════
-   NAVIGATION
-════════════════════════════════════ */
-function nav(pg){
-  $$('.page').forEach(p=>p.classList.remove('active'));
-  const el = $('page-'+pg);
-  if(el) el.classList.add('active');
-  else $('page-land').classList.add('active');
-  window.scrollTo(0,0);
-  if(pg==='dash'){ setGreeting(); loadItems(); updBadge(); }
-}
-function navAdmin(){ nav('admin-login'); }
-function navToAdmin(){
-  $$('.page').forEach(p=>p.classList.remove('active'));
-  $('page-admin').classList.add('active');
-  window.scrollTo(0,0);
-  loadAdminDashboard();
-  loadAdminItems();
-  loadAdminUsers();
-  loadAdminOrders();
-}
-
-/* ════════════════════════════════════
-   BOOT — restore session on load
-════════════════════════════════════ */
-async function initPage(){
-  nav('land');
-  const res = await API.me();
-  if(res.ok && res.data.authenticated){
-    user = res.data.user;
-    if(user.isAdmin){ navToAdmin(); }
-    else{ setAvatar(); nav('dash'); }
+function checkPwdMatch(id1, id2, matchId){
+  const v1 = document.getElementById(id1)?.value;
+  const v2 = document.getElementById(id2)?.value;
+  const el  = document.getElementById(matchId);
+  if(!el || !v2) return;
+  if(v1===v2 && v2.length>0){
+    el.innerHTML = '<i class="fas fa-check-circle"></i> Passwords match';
+    el.className = 'pwd-match match';
+  } else {
+    el.innerHTML = '<i class="fas fa-times-circle"></i> Passwords do not match';
+    el.className = 'pwd-match no-match';
   }
 }
 
-/* ════════════════════════════════════
-   AUTH — Login
-════════════════════════════════════ */
+/* ══════════════════════════════════════════
+   USER LOGIN  — API + localStorage fallback
+══════════════════════════════════════════ */
 async function doLogin(){
-  const em = $('l-em').value.trim();
-  const pw = $('l-pw').value;
-  if(!em||!isEmail(em)){ showErr('l-em-err','Please enter a valid email address'); return; }
-  if(!pw||pw.length<6){ showErr('l-pw-err','Password must be at least 6 characters'); return; }
+  const em = (document.getElementById('l-em')?.value || '').trim();
+  const pw = document.getElementById('l-pw')?.value || '';
 
-  // Show loading state
-  const btn = $('login-btn');
-  const orig = btn?.innerHTML;
-  if(btn){ btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Signing in…'; btn.disabled=true; }
+  clearErr('l-em-err'); clearErr('l-pw-err');
 
-  const res = await API.login({email:em, password:pw});
+  let valid = true;
+  if(!em || !isEmail(em)){ showErr('l-em-err','Please enter a valid email address'); valid=false; }
+  if(!pw || pw.length < 1){ showErr('l-pw-err','Please enter your password'); valid=false; }
+  if(!valid) return;
 
-  if(btn){ btn.innerHTML=orig; btn.disabled=false; }
+  const btn = document.getElementById('login-btn');
+  if(btn){ btn.disabled=true; btn.innerHTML='Signing in… <i class="fas fa-spinner fa-spin"></i>'; }
 
-  if(res.status===403 && res.data.status==='pending'){
-    openModal('pending-approval-modal');
-    $('pending-email').textContent = em;
+  // ── Try backend API ──
+  if(_backendOnline) {
+    const r = await Api.post('/auth/login', { email: em, password: pw });
+    if(btn){ btn.disabled=false; btn.innerHTML='Sign In <i class="fas fa-arrow-right"></i>'; }
+    if(r && r.success) {
+      Token.set(r.data.access_token, r.data.refresh_token);
+      const u = r.data.user;
+      save(SK.user, u);
+      user = u;
+      if(u.is_admin) {
+        toast('Admin login successful 🛡️','suc');
+        setTimeout(() => { loadAdminData(); navToAdmin(); }, 400);
+      } else {
+        setAvatar();
+        toast('Logged in successfully! Welcome back 👋','suc');
+        setTimeout(() => { loadDashboardData(); nav('dash'); }, 400);
+      }
+      return;
+    }
+    if(r && !r.success) {
+      if(r.error === 'pending') { openModal('pending-approval-modal'); return; }
+      if(r.error && r.error.toLowerCase().includes('email')) showErr('l-em-err', r.error);
+      else showErr('l-pw-err', r.message || r.error || 'Login failed');
+      return;
+    }
+    // r===null means network error, fall through to localStorage
+  }
+
+  // ── Fallback: localStorage ──
+  if(btn){ btn.disabled=false; btn.innerHTML='Sign In <i class="fas fa-arrow-right"></i>'; }
+  if(em.toLowerCase().trim() === ADMIN_EMAIL.toLowerCase().trim() && pw === ADMIN_PASSWORD){
+    const adminUser = { name: ADMIN_NAME, email: ADMIN_EMAIL, isAdmin: true };
+    saveSession(adminUser);
+    toast('Admin login successful 🛡️','suc');
+    setTimeout(() => { navToAdmin(); startAutoRefresh(true); }, 400);
     return;
   }
-  if(!res.ok){
-    const msg = res.data.error||'Login failed';
-    if(msg.toLowerCase().includes('email')||msg.toLowerCase().includes('account')) showErr('l-em-err',msg);
-    else showErr('l-pw-err',msg);
-    return;
-  }
-  user = res.data.user;
-  if(user.isAdmin){ toast('Admin login successful 🛡️','suc'); setTimeout(()=>navToAdmin(),400); }
-  else{ setAvatar(); toast('Logged in successfully! Welcome back 👋','suc'); setTimeout(()=>nav('dash'),400); }
+  const found = users.find(u => u.email.toLowerCase() === em.toLowerCase());
+  if(!found){ showErr('l-em-err','No account found with this email. Please register first.'); return; }
+  let pwMatch = false;
+  try { pwMatch = (found.password === btoa(pw)); } catch(e){ pwMatch = false; }
+  if(!pwMatch){ showErr('l-pw-err','Incorrect password. Please try again.'); return; }
+  if(found.status === 'pending'){ openModal('pending-approval-modal'); const pe=document.getElementById('pending-email'); if(pe) pe.textContent=em; return; }
+  if(found.status === 'rejected'){ showErr('l-em-err','Your account has been rejected. Contact admin for help.'); return; }
+  if(found.status !== 'approved'){ showErr('l-em-err','Account not yet activated. Contact admin.'); return; }
+  user = found; saveSession(user); setAvatar();
+  logActivity('login', `User signed in`, user.email);
+  toast('Logged in successfully! Welcome back 👋','suc');
+  setTimeout(() => { nav('dash'); startAutoRefresh(false); }, 400);
 }
 
-/* AUTH — Register */
+/* ══════════════════════════════════════════
+   USER REGISTER  — API + localStorage fallback
+══════════════════════════════════════════ */
 async function doRegister(){
-  const nm = $('r-nm').value.trim();
-  const em = $('r-em').value.trim();
-  const pw = $('r-pw').value;
-  if(!nm||nm.split(' ').filter(w=>w).length<2){ showErr('r-nm-err','Enter at least 2 names'); return; }
-  if(!em||!isEmail(em)){ showErr('r-em-err','Enter a valid email'); return; }
-  const score = pwdStrFull(pw,'rg');
-  if(!pw||score<2){ showErr('r-pw-err','Password too weak — add uppercase, numbers or symbols'); return; }
+  const nm = (document.getElementById('r-nm')?.value || '').trim();
+  const em = (document.getElementById('r-em')?.value || '').trim();
+  const pw =  document.getElementById('r-pw')?.value || '';
+
+  clearErr('r-nm-err'); clearErr('r-em-err'); clearErr('r-pw-err');
+
+  let valid = true;
+  if(!nm || nm.split(' ').filter(w=>w).length < 2){ showErr('r-nm-err','Please enter your full name (at least 2 names)'); valid=false; }
+  if(!em || !isEmail(em)){ showErr('r-em-err','Please enter a valid email address'); valid=false; }
+  if(!pw || pw.length < 6){ showErr('r-pw-err','Password must be at least 6 characters'); valid=false; }
+  if(!valid) return;
+
+  if(em.toLowerCase().trim() === ADMIN_EMAIL.toLowerCase().trim()){
+    showErr('r-em-err','This email address is reserved. Please use a different one.');
+    return;
+  }
 
   const btn = document.querySelector('#page-register .btn-auth');
-  const orig = btn?.innerHTML;
-  if(btn){ btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Creating account…'; btn.disabled=true; }
+  if(btn){ btn.disabled=true; btn.innerHTML='Creating account… <i class="fas fa-spinner fa-spin"></i>'; }
 
-  const res = await API.register({name:nm, email:em, password:pw});
+  // ── Try backend API ──
+  if(_backendOnline) {
+    const r = await Api.post('/auth/register', { name: nm, email: em, password: pw });
+    if(btn){ btn.disabled=false; btn.innerHTML='Create Account <i class="fas fa-user-plus"></i>'; }
+    if(r && r.success) {
+      openModal('pending-approval-modal');
+      const pe = document.getElementById('pending-email');
+      if(pe) pe.textContent = em;
+      ['r-nm','r-em','r-pw'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+      toast('Registration successful! Awaiting admin approval ✅','suc');
+      return;
+    }
+    if(r && !r.success) {
+      if(r.error && r.error.toLowerCase().includes('email')) showErr('r-em-err', r.error);
+      else showErr('r-em-err', r.message || r.error || 'Registration failed');
+      return;
+    }
+  }
 
-  if(btn){ btn.innerHTML=orig; btn.disabled=false; }
-
-  if(!res.ok){ showErr('r-em-err', res.data.error||'Registration failed'); return; }
+  // ── Fallback: localStorage ──
+  if(btn){ btn.disabled=false; btn.innerHTML='Create Account <i class="fas fa-user-plus"></i>'; }
+  if(users.find(u => u.email.toLowerCase() === em.toLowerCase())){
+    showErr('r-em-err','An account with this email already exists. Please sign in.');
+    return;
+  }
+  const newUser = {
+    id: Date.now(), name: nm, email: em.toLowerCase(),
+    password: btoa(pw), status: 'pending',
+    registeredAt: new Date().toLocaleDateString('en-KE'), isAdmin: false
+  };
+  users.push(newUser);
+  save(SK.users, users);
+  logActivity('register', `New user registered: ${nm}`, em);
   openModal('pending-approval-modal');
-  $('pending-email').textContent = em;
-  ['r-nm','r-em','r-pw'].forEach(id=>{ const el=$(id); if(el) el.value=''; });
-  toast('Registration submitted! Awaiting admin approval ✅','suc');
+  const pe = document.getElementById('pending-email');
+  if(pe) pe.textContent = em;
+  ['r-nm','r-em','r-pw'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+  toast('Registration successful! Awaiting admin approval ✅','suc');
 }
 
-/* AUTH — Reset Password */
-async function doReset(){
-  const em=$('fp-em').value.trim(), np=$('fp-np').value, cp=$('fp-cp').value;
-  if(!em||!isEmail(em)){ showErr('fp-em-err','Enter a valid email address'); return; }
-  if(np.length<8){ toast('Password must be at least 8 characters','err'); return; }
-  if(np!==cp){ toast('Passwords do not match!','err'); return; }
-  const res = await API.resetPassword({email:em, newPassword:np});
-  if(!res.ok){ showErr('fp-em-err', res.data.error||'Reset failed'); return; }
+/* ══════════════════════════════════════════
+   SOCIAL LOGIN  — real OAuth redirect + localStorage fallback
+══════════════════════════════════════════ */
+function socialLogin(provider){
+  // If OAuth clientId is configured, do a real redirect
+  const oauthUrl = buildOAuthUrl(provider);
+  if (oauthUrl) {
+    // Show loading overlay, then redirect
+    _socialLoginProvider = provider;
+    const names = { google:'Google', facebook:'Facebook', github:'GitHub', twitter:'X (Twitter)' };
+    const overlay = document.getElementById('social-ov');
+    if (overlay) {
+      const sovTxt = document.getElementById('sov-txt');
+      const sovSub = document.getElementById('sov-sub');
+      if (sovTxt) sovTxt.textContent = `Connecting to ${names[provider]||provider}…`;
+      if (sovSub) sovSub.textContent = `Redirecting you to ${names[provider]||provider} to verify your account`;
+      overlay.classList.add('open');
+    }
+    setTimeout(() => { window.location.href = oauthUrl; }, 1200);
+    return;
+  }
+
+  // Fallback: simulate OAuth flow then show completion form
+  _socialLoginProvider = provider;
+  const names = { google:'Google', facebook:'Facebook', github:'GitHub', twitter:'X (Twitter)' };
+  const overlay = document.getElementById('social-ov');
+  if(!overlay) return;
+  const sovTxt = document.getElementById('sov-txt');
+  const sovSub = document.getElementById('sov-sub');
+  if(sovTxt) sovTxt.textContent = `Connecting to ${names[provider]||provider}…`;
+  if(sovSub) sovSub.textContent = `Redirecting you to ${names[provider]||provider} to verify your account`;
+  overlay.classList.add('open');
+  setTimeout(() => {
+    overlay.classList.remove('open');
+    showSocialForm(provider, names[provider]||provider);
+  }, 2000);
+}
+
+function showSocialForm(provider, providerName){
+  const el = document.getElementById('social-complete-modal');
+  if(el){
+    const sp = document.getElementById('sc-provider');
+    if(sp) sp.textContent = providerName;
+    const se = document.getElementById('sc-email');
+    const sn = document.getElementById('sc-name');
+    if(se) se.value = '';
+    if(sn) sn.value = '';
+    el.classList.add('open');
+  } else {
+    /* fallback if modal missing */
+    completeSocialLogin(provider, `user_${Date.now()}@${provider}.com`, `${providerName} User`);
+  }
+}
+
+function completeSocialLogin(provider, email, name){
+  closeModal('social-complete-modal');
+  if(!email || !isEmail(email)){ toast('Invalid email from '+provider,'err'); return; }
+  if(!name || name.trim().length < 1){ name = (provider.charAt(0).toUpperCase()+provider.slice(1))+' User'; }
+
+  /* check existing */
+  let existing = users.find(u => u.email.toLowerCase() === email.toLowerCase());
+  if(existing){
+    if(existing.status === 'pending'){
+      openModal('pending-approval-modal');
+      const pe = document.getElementById('pending-email');
+      if(pe) pe.textContent = email;
+      return;
+    }
+    if(existing.status === 'rejected'){
+      toast('Your account has been rejected. Contact admin.','err');
+      return;
+    }
+    /* approved — log in directly */
+    user = existing;
+    saveSession(user);
+    setAvatar();
+    toast(`Logged in via ${provider} ✓`,'suc');
+    setTimeout(() => nav('dash'), 400);
+    return;
+  }
+
+  /* new social user — register as pending */
+  const newUser = {
+    id: Date.now(),
+    name: name.trim(),
+    email: email.toLowerCase(),
+    password: btoa('social_' + provider + '_' + Date.now()),
+    status: 'pending',
+    registeredAt: new Date().toLocaleDateString('en-KE'),
+    socialProvider: provider,
+    isAdmin: false
+  };
+  users.push(newUser);
+  save(SK.users, users);
+  openModal('pending-approval-modal');
+  const pe = document.getElementById('pending-email');
+  if(pe) pe.textContent = email;
+  toast('Account created via '+provider+'! Awaiting admin approval.','suc');
+}
+
+function doSocialComplete(){
+  const email = (document.getElementById('sc-email')?.value || '').trim();
+  const name  = (document.getElementById('sc-name')?.value  || '').trim();
+  if(!email || !isEmail(email)){ toast('Please enter a valid email','err'); return; }
+  if(!name || name.length < 2){ toast('Please enter your full name','err'); return; }
+  completeSocialLogin(_socialLoginProvider, email, name);
+}
+
+/* ══════════════════════════════════════════
+   FORGOT PASSWORD
+══════════════════════════════════════════ */
+function doReset(){
+  const em = (document.getElementById('fp-em')?.value || '').trim();
+  const np =  document.getElementById('fp-np')?.value || '';
+  const cp =  document.getElementById('fp-cp')?.value || '';
+  clearErr('fp-em-err');
+  if(!em || !isEmail(em)){ showErr('fp-em-err','Enter a valid email address'); return; }
+  if(np.length < 8){ toast('Password must be at least 8 characters','err'); return; }
+  if(np !== cp){ toast('Passwords do not match!','err'); return; }
+  const found = users.find(u => u.email.toLowerCase() === em.toLowerCase());
+  if(!found){ showErr('fp-em-err','No account found with this email.'); return; }
+  found.password = btoa(np);
+  save(SK.users, users);
   toast('Password reset successfully ✓','suc');
-  setTimeout(()=>nav('login'),1200);
+  setTimeout(() => nav('login'), 1200);
 }
 
-/* AUTH — Logout */
+/* ══════════════════════════════════════════
+   LOGOUT
+══════════════════════════════════════════ */
 async function doLogout(){
   closeModal('lo-modal');
-  await API.logout();
-  user=null; cart=[];
+  if(_backendOnline && Token.get()) {
+    await Api.post('/auth/logout').catch(() => {});
+  }
+  if(user) logActivity('logout', `User signed out`, user.email);
+  clearSession(); // also calls stopAutoRefresh()
+  cart = []; save(SK.cart, []);
   updBadge();
   toast('Logged out. See you soon 👋');
-  setTimeout(()=>nav('land'),600);
+  setTimeout(() => nav('land'), 600);
 }
 
-/* AUTH — Admin Login */
+/* ══════════════════════════════════════════
+   ADMIN LOGIN  — API + localStorage fallback
+══════════════════════════════════════════ */
 async function doAdminLogin(){
-  const em=$('al-em').value.trim(), pw=$('al-pw').value;
-  if(!em||!isEmail(em)){ showErr('al-em-err','Enter a valid admin email'); return; }
+  const em = (document.getElementById('al-em')?.value || '').trim();
+  const pw =  document.getElementById('al-pw')?.value || '';
+  clearErr('al-em-err'); clearErr('al-pw-err');
+
+  if(!em){ showErr('al-em-err','Enter your admin email'); return; }
+  if(!isEmail(em)){ showErr('al-em-err','Enter a valid email address'); return; }
   if(!pw){ showErr('al-pw-err','Enter your password'); return; }
 
   const btn = document.querySelector('#page-admin-login .btn-auth');
-  const orig = btn?.innerHTML;
-  if(btn){ btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Verifying…'; btn.disabled=true; }
+  if(btn){ btn.disabled=true; btn.innerHTML='Verifying… <i class="fas fa-spinner fa-spin"></i>'; }
 
-  const res = await API.login({email:em, password:pw});
+  if(_backendOnline) {
+    const r = await Api.post('/auth/login', { email: em, password: pw });
+    if(btn){ btn.disabled=false; btn.innerHTML='Access Admin Panel <i class="fas fa-shield-alt"></i>'; }
+    if(r && r.success && r.data.user && r.data.user.is_admin) {
+      Token.set(r.data.access_token, r.data.refresh_token);
+      const u = r.data.user;
+      save(SK.user, u); user = u;
+      toast('Admin access granted 🛡️','suc');
+      setTimeout(() => navToAdmin(), 400);
+      return;
+    }
+    if(r && r.success && !(r.data.user && r.data.user.is_admin)) {
+      showErr('al-em-err','Only admin accounts may access this panel');
+      return;
+    }
+    if(r && !r.success) {
+      showErr('al-pw-err', r.message || 'Incorrect credentials');
+      return;
+    }
+  }
 
-  if(btn){ btn.innerHTML=orig; btn.disabled=false; }
-
-  if(!res.ok){ showErr('al-pw-err', res.data.error||'Incorrect credentials'); return; }
-  if(!res.data.user?.isAdmin){ showErr('al-em-err','Only the designated admin may access this panel'); return; }
-  user = res.data.user;
+  // Fallback
+  if(btn){ btn.disabled=false; btn.innerHTML='Access Admin Panel <i class="fas fa-shield-alt"></i>'; }
+  if(em.toLowerCase().trim() !== ADMIN_EMAIL.toLowerCase().trim()){
+    showErr('al-em-err','Only the designated admin email may access this panel'); return;
+  }
+  if(pw !== ADMIN_PASSWORD){
+    showErr('al-pw-err','Incorrect admin password. Please try again.'); return;
+  }
+  const adminUser = { name: ADMIN_NAME, email: ADMIN_EMAIL, isAdmin: true };
+  saveSession(adminUser);
+  logActivity('admin_login', 'Admin panel accessed', ADMIN_EMAIL);
   toast('Admin access granted 🛡️','suc');
-  setTimeout(()=>navToAdmin(),400);
+  setTimeout(() => { navToAdmin(); startAutoRefresh(true); }, 400);
 }
 
-function doAdminLogout(){ API.logout(); user=null; toast('Admin logged out'); nav('land'); }
+async function doAdminLogout(){
+  if(_backendOnline && Token.get()) {
+    await Api.post('/auth/logout').catch(() => {});
+  }
+  logActivity('admin_logout', 'Admin logged out', ADMIN_EMAIL);
+  clearSession(); // also calls stopAutoRefresh()
+  toast('Admin logged out');
+  nav('land');
+}
 
-/* Social Login stubs */
-function socialLogin(provider){
-  _socialProvider = provider;
-  const names = {google:'Google',facebook:'Facebook',github:'GitHub',twitter:'X (Twitter)'};
-  const overlay = $('social-ov');
-  $('sov-txt').textContent = `Connecting to ${names[provider]}…`;
-  $('sov-sub').textContent = `Redirecting you to ${names[provider]} to verify your account`;
-  overlay.classList.add('open');
-  setTimeout(()=>{ overlay.classList.remove('open'); showSocialForm(provider,names[provider]); },2500);
-}
-function showSocialForm(provider,providerName){
-  $('sc-provider').textContent = providerName;
-  $('sc-email').value=''; $('sc-name').value='';
-  openModal('social-complete-modal');
-}
-async function doSocialComplete(){
-  const email=$('sc-email')?.value.trim(), name=$('sc-name')?.value.trim();
-  if(!email||!isEmail(email)){ toast('Enter a valid email','err'); return; }
-  if(!name||name.length<2){ toast('Enter your full name','err'); return; }
-  closeModal('social-complete-modal');
-  const res = await API.register({name, email, password:'Social@'+Date.now()});
-  if(res.ok || (res.data.error||'').includes('already exists')){
-    openModal('pending-approval-modal');
-    $('pending-email').textContent = email;
-    toast('Account submitted! Awaiting admin approval.','suc');
-  } else { toast(res.data.error||'Failed','err'); }
-}
+/* OTP stubs (not implemented — just close) */
 function doVerifyOTP(){ closeModal('otp-modal'); }
 function closeOTPModal(){ closeModal('otp-modal'); }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════
    TAB SWITCHING
-════════════════════════════════════ */
+══════════════════════════════════════════ */
 function swTab(tab, btn){
-  $$('.d-tc').forEach(t=>t.classList.remove('on'));
-  $$('.d-tab,.mb-btn').forEach(b=>b.classList.remove('on'));
-  $('tc-'+tab)?.classList.add('on');
-  $('dt-'+tab)?.classList.add('on');
-  $('mb-'+tab)?.classList.add('on');
+  document.querySelectorAll('.d-tc').forEach(t => t.classList.remove('on'));
+  document.querySelectorAll('.d-tab,.mb-btn').forEach(b => b.classList.remove('on'));
+  document.getElementById('tc-'+tab)?.classList.add('on');
+  document.getElementById('dt-'+tab)?.classList.add('on');
+  document.getElementById('mb-'+tab)?.classList.add('on');
   window.scrollTo(0,0);
-  if(tab==='cart') renderCart();
-  if(tab==='analytics') renderAnalytics();
-  if(tab==='home') loadItems();
+  if(tab === 'cart') renderCart();
+  if(tab === 'analytics') renderAnalytics();
 }
 
 function swAdminTab(tab, btn){
-  $$('.a-tc').forEach(t=>t.classList.remove('on'));
-  $$('.a-tab').forEach(b=>b.classList.remove('on'));
-  $('atc-'+tab)?.classList.add('on');
+  document.querySelectorAll('.a-tc').forEach(t => t.classList.remove('on'));
+  document.querySelectorAll('.a-tab').forEach(b => b.classList.remove('on'));
+  document.getElementById('atc-'+tab)?.classList.add('on');
   if(btn) btn.classList.add('on');
-  if(tab==='items')     loadAdminItems();
-  if(tab==='users')     loadAdminUsers();
-  if(tab==='receipts')  loadAdminOrders();
-  if(tab==='dashboard') loadAdminDashboard();
+  if(tab === 'items')     renderAdminItems();
+  if(tab === 'users')     renderAdminUsers();
+  if(tab === 'receipts')  renderAdminReceipts();
+  if(tab === 'dashboard') renderAdminDashboard();
+  if(tab === 'activity')  renderAdminActivity();
 }
 
-/* ════════════════════════════════════
-   ITEMS — Load from API
-════════════════════════════════════ */
-async function loadItems(){
-  const srch = $('srch')?.value||'';
-  const params = {cat:activeCat, q:srch, sort:'newest'};
-  const res = await API.getItems(params);
-  if(!res.ok){ toast('Failed to load items','err'); return; }
-  items = res.data.items||[];
-  renderItems();
-}
+/* ══════════════════════════════════════════
+   ITEMS
+══════════════════════════════════════════ */
+function renderItems(cat, srch){
+  cat  = cat  || activeCat;
+  srch = srch || document.getElementById('srch')?.value || '';
+  let list = items.filter(i => i.status === 'approved');
+  if(cat !== 'all') list = list.filter(i => i.cat === cat);
+  if(srch) list = list.filter(i =>
+    i.name.toLowerCase().includes(srch.toLowerCase()) ||
+    (i.desc||'').toLowerCase().includes(srch.toLowerCase())
+  );
 
-function renderItems(){
-  const cnt=$('ic-cnt'); if(cnt) cnt.textContent=items.length;
-  const g=$('ig'); if(!g) return;
+  const cnt = document.getElementById('ic-cnt');
+  if(cnt) cnt.textContent = list.length;
+  const g = document.getElementById('ig');
+  if(!g) return;
 
-  if(!items.length){
-    g.innerHTML=`<div style="grid-column:1/-1;text-align:center;padding:80px 24px;color:var(--tx3)">
+  if(!list.length){
+    g.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:80px 24px;color:var(--tx3)">
       <div style="font-size:70px;margin-bottom:16px">🔍</div>
       <div style="font-size:20px;font-weight:800;color:var(--tx1)">No items found</div>
       <div style="margin-top:8px;font-size:14px">Try a different keyword or category</div>
     </div>`;
     return;
   }
-  g.innerHTML = items.map((item,i)=>{
-    const imgHtml = item.image_url
-      ? `<img src="${item.image_url}" alt="${item.name}" loading="lazy">`
-      : `<div class="ic-img-placeholder" style="background:${catBg[item.category]||catBg.other};display:flex;align-items:center;justify-content:center;font-size:56px;width:100%;height:100%">${item.emoji||'🎒'}</div>`;
-    const date = item.created_at ? new Date(item.created_at).toLocaleDateString('en-KE') : '';
+
+  g.innerHTML = list.map((item, i) => {
+    const imgHtml = item.image
+      ? `<img src="${item.image}" alt="${item.name}" loading="lazy">`
+      : `<div class="ic-img-placeholder" style="background:${catBg[item.cat]||catBg.other};display:flex;align-items:center;justify-content:center;font-size:56px">${item.emoji||'🎒'}</div>`;
     return `
-    <div class="ic" style="animation:fadeUp .4s ease ${i*.04}s both">
+    <div class="ic" style="animation:fadeUp .4s ease ${i*.05}s both">
       <div class="ic-img">
         ${imgHtml}
-        <div class="ic-badge ${item.is_new?'b-new':'b-used'}">${item.is_new?'Like New':'Used'}</div>
+        <div class="ic-badge ${item.isNew?'b-new':'b-used'}">${item.isNew?'Like New':'Used'}</div>
       </div>
       <div class="ic-body">
-        <div class="ic-topline"><span class="ic-cat">${item.emoji||'🎒'} ${item.category}</span><span class="ic-date">${date}</span></div>
+        <div class="ic-topline"><span class="ic-cat">${item.emoji||'🎒'} ${item.cat}</span><span class="ic-date">${item.postedAt||''}</span></div>
         <div class="ic-name" title="${item.name}">${item.name}</div>
         <div class="ic-metas">
-          <span class="ic-m"><i class="fas fa-map-marker-alt"></i>${item.location||''}</span>
+          <span class="ic-m"><i class="fas fa-map-marker-alt"></i>${item.loc||''}</span>
           <span class="ic-m"><i class="fas fa-phone"></i>${item.phone||''}</span>
         </div>
-        <div class="ic-desc">${item.description||''}</div>
-        <div class="ic-seller">Seller: ${item.seller_name||'Anonymous'}</div>
-        <div class="ic-price">KSh ${Number(item.price).toLocaleString()} <span>/ item</span></div>
+        <div class="ic-desc">${item.desc||''}</div>
+        <div class="ic-seller">Seller: ${item.seller||'Anonymous'}</div>
+        <div class="ic-price">KSh ${item.price.toLocaleString()} <span>/ item</span></div>
         <div class="ic-acts">
           <button class="btn-ic-cart" onclick="addCart(${item.id})"><i class="fas fa-cart-plus"></i> Add to Cart</button>
-          <button class="ic-icon-btn chat-btn" onclick="openChat(${item.id})" title="Chat"><i class="fas fa-comment-dots"></i></button>
+          <button class="ic-icon-btn chat-btn" onclick="openChat(${item.id})" title="Chat with seller"><i class="fas fa-comment-dots"></i></button>
           <button class="ic-icon-btn wish" id="w${item.id}" onclick="togWish(${item.id},this)"><i class="fas fa-heart"></i></button>
         </div>
       </div>
@@ -1934,101 +2630,114 @@ function renderItems(){
 }
 
 function setCat(cat, btn){
-  activeCat=cat;
-  $$('.chip').forEach(c=>c.classList.remove('on'));
+  activeCat = cat;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('on'));
   btn.classList.add('on');
-  loadItems();
+  renderItems(cat, document.getElementById('srch')?.value || '');
 }
-function filterItems(){ loadItems(); }
-function togWish(id,btn){ btn.classList.toggle('on'); toast(btn.classList.contains('on')?'Added to wishlist ❤️':'Removed from wishlist',btn.classList.contains('on')?'suc':''); }
+function filterItems(){ renderItems(activeCat, document.getElementById('srch')?.value||''); }
+function togWish(id, btn){
+  btn.classList.toggle('on');
+  toast(btn.classList.contains('on') ? 'Added to wishlist ❤️' : 'Removed from wishlist', btn.classList.contains('on') ? 'suc' : '');
+}
 
 /* ── Post Item ── */
-function selCat(el,cat){
-  $$('.co').forEach(c=>c.classList.remove('sel'));
-  el.classList.add('sel'); postCat=cat; $('p-cat').value=cat;
+function selCat(el, cat){
+  document.querySelectorAll('.co').forEach(c => c.classList.remove('sel'));
+  el.classList.add('sel');
+  postCat = cat;
+  const pc = document.getElementById('p-cat');
+  if(pc) pc.value = cat;
 }
 
-async function postItem(){
-  const nm=$('p-nm').value.trim(), pr=$('p-pr').value, ph=$('p-ph').value.trim();
-  const lc=$('p-lc').value.trim(), ds=$('p-ds').value.trim(), cn=$('p-cn').value;
-  if(!nm||!pr||!ph||!lc){ toast('Please fill all required fields','err'); return; }
+function postItem(){
+  const nm = (document.getElementById('p-nm')?.value || '').trim();
+  const pr =  document.getElementById('p-pr')?.value || '';
+  const ph = (document.getElementById('p-ph')?.value || '').trim();
+  const lc = (document.getElementById('p-lc')?.value || '').trim();
+  const ds = (document.getElementById('p-ds')?.value || '').trim();
+  const cn =  document.getElementById('p-cn')?.value || 'used';
+
+  if(!nm || !pr || !ph || !lc){ toast('Please fill all required fields','err'); return; }
   if(!user){ toast('Please log in first','err'); nav('login'); return; }
 
-  const btn = document.querySelector('.btn-post');
-  const orig = btn?.innerHTML;
-  if(btn){ btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Submitting…'; btn.disabled=true; }
+  const newItem = {
+    id: Date.now(),
+    name: nm,
+    price: parseFloat(pr),
+    phone: ph,
+    loc: lc,
+    desc: ds,
+    cat: postCat,
+    emoji: catEmoji[postCat] || '🎒',
+    isNew: cn === 'new',
+    image: pendingImage,
+    status: 'pending',
+    seller: user.name,
+    sellerEmail: user.email,
+    postedAt: new Date().toLocaleDateString('en-KE')
+  };
+  items.unshift(newItem);
+  save(SK.items, items);
+  logActivity('item_posted', `New item posted: "${nm}" (KSh ${parseFloat(pr).toLocaleString()})`, user.email);
 
-  const res = await API.postItem({
-    name:nm, price:parseFloat(pr), phone:ph, location:lc,
-    description:ds, category:postCat, emoji:catEmoji[postCat]||'🎒',
-    is_new:cn==='new', image:pendingImage
-  });
-
-  if(btn){ btn.innerHTML=orig; btn.disabled=false; }
-
-  if(!res.ok){ toast(res.data.error||'Failed to post item','err'); return; }
-  ['p-nm','p-pr','p-ph','p-lc','p-ds'].forEach(id=>{ const el=$(id); if(el) el.value=''; });
-  clearImgPreview();
-  pendingImage=null;
+  ['p-nm','p-pr','p-ph','p-lc','p-ds'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+  clearImg({ stopPropagation: ()=>{} });
+  pendingImage = null;
   toast('Item submitted for admin approval! ✅','suc');
-  setTimeout(()=>swTab('home',$('dt-home')),900);
+  setTimeout(() => swTab('home', document.getElementById('dt-home')), 900);
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════
    CART
-════════════════════════════════════ */
+══════════════════════════════════════════ */
 function updBadge(){
-  const cnt = cart.reduce((s,c)=>s+(c.quantity||1),0);
-  $$('#cart-badge,#cart-badge-mob').forEach(el=>{ if(el) el.textContent=cnt; });
+  const cnt = cart.reduce((s,c) => s + (c.qty||1), 0);
+  document.querySelectorAll('#cart-badge,#cart-badge-mob').forEach(el => { if(el) el.textContent = cnt; });
 }
 
-async function addCart(id){
-  if(!user){ toast('Please log in to add to cart','warn'); nav('login'); return; }
-  const item = items.find(i=>i.id===id);
+function addCart(id){
+  const item = items.find(i => i.id === id);
   if(!item) return;
-  const res = await API.addToCart({item_id:id, quantity:1});
-  if(!res.ok){ toast(res.data.error||'Failed to add to cart','err'); return; }
-  const ex=cart.find(c=>(c.item_id||c.id)===id);
-  if(ex) ex.quantity=(ex.quantity||1)+1;
-  else cart.push({item_id:id,id,quantity:1,name:item.name,price:Number(item.price),emoji:item.emoji,image_url:item.image_url,location:item.location});
+  const ex = cart.find(c => c.id === id);
+  if(ex){ ex.qty = (ex.qty||1) + 1; toast(`${item.name} — qty updated`); }
+  else { cart.push({...item, qty:1}); toast(`${item.name} added to cart ✓`,'suc'); }
+  save(SK.cart, cart);
   updBadge();
-  toast(`${item.name} added to cart ✓`,'suc');
 }
 
-async function renderCart(){
-  const layout=$('cart-layout'); if(!layout) return;
-  const res = await API.getCart();
-  if(res.ok){ cart=res.data.cart||[]; updBadge(); }
-
+function renderCart(){
+  const layout = document.getElementById('cart-layout');
+  if(!layout) return;
   if(!cart.length){
-    layout.innerHTML=`<div class="cart-empty" style="grid-column:1/-1">
+    layout.innerHTML = `<div class="cart-empty" style="grid-column:1/-1">
       <span class="ce-ico">🛒</span>
       <div style="font-size:20px;font-weight:800;color:var(--tx1);margin-bottom:8px">Your cart is empty</div>
       <div style="font-size:14px;color:var(--tx3)">Browse items and add them here</div>
-      <button class="btn-hero-p" style="margin:20px auto 0;display:flex" onclick="swTab('home',$('dt-home'))">
+      <button class="btn-hero-p" style="margin:20px auto 0;display:flex" onclick="swTab('home',document.getElementById('dt-home'))">
         <i class="fas fa-shopping-bag"></i> Browse Items
       </button>
     </div>`;
     return;
   }
-  const sub=cart.reduce((s,c)=>s+Number(c.price)*(c.quantity||1),0);
-  const cnt=cart.reduce((s,c)=>s+(c.quantity||1),0);
-  layout.innerHTML=`
+  const sub = cart.reduce((s,c) => s + c.price * (c.qty||1), 0);
+  const cnt = cart.reduce((s,c) => s + (c.qty||1), 0);
+  layout.innerHTML = `
     <div class="cart-list">
-      ${cart.map(item=>`
+      ${cart.map(item => `
         <div class="cc">
-          <div class="cc-thumb">${item.image_url?`<img src="${item.image_url}">`:(item.emoji||'📦')}</div>
+          <div class="cc-thumb">${item.image ? `<img src="${item.image}">` : item.emoji||'📦'}</div>
           <div class="cc-info">
             <div class="cc-name">${item.name}</div>
-            <div class="cc-loc"><i class="fas fa-map-marker-alt"></i> ${item.location||''}</div>
-            <div class="cc-price">KSh ${(Number(item.price)*(item.quantity||1)).toLocaleString()}<span class="cc-each">@ KSh ${Number(item.price).toLocaleString()} each</span></div>
+            <div class="cc-loc"><i class="fas fa-map-marker-alt"></i> ${item.loc||''}</div>
+            <div class="cc-price">KSh ${(item.price*(item.qty||1)).toLocaleString()}<span class="cc-each">@ KSh ${item.price.toLocaleString()} each</span></div>
           </div>
           <div class="qty-ctrl">
-            <button class="qb" onclick="chgQty(${item.item_id||item.id},-1)">−</button>
-            <span class="qv">${item.quantity||1}</span>
-            <button class="qb" onclick="chgQty(${item.item_id||item.id},1)">+</button>
+            <button class="qb" onclick="chgQty(${item.id},-1)">−</button>
+            <span class="qv">${item.qty||1}</span>
+            <button class="qb" onclick="chgQty(${item.id},1)">+</button>
           </div>
-          <button class="btn-rm" onclick="rmCart(${item.item_id||item.id})" title="Remove"><i class="fas fa-trash"></i></button>
+          <button class="btn-rm" onclick="rmCart(${item.id})" title="Remove"><i class="fas fa-trash"></i></button>
         </div>`).join('')}
     </div>
     <div>
@@ -2037,7 +2746,7 @@ async function renderCart(){
         <div class="sum-r"><span>Items (${cnt})</span><span class="sum-v">KSh ${sub.toLocaleString()}</span></div>
         <div class="sum-r"><span>Delivery</span><span class="sum-v" style="color:var(--green)">Cash on Delivery</span></div>
         <div class="sum-r tot"><span>Total</span><span class="sum-v">KSh ${sub.toLocaleString()}</span></div>
-        <button class="btn-chk" onclick="doCheckout()"><i class="fas fa-lock"></i> Proceed to Checkout</button>
+        <button class="btn-chk" onclick="checkout()"><i class="fas fa-lock"></i> Proceed to Checkout</button>
         <div style="text-align:center;font-size:11px;color:var(--tx3);margin-top:13px">
           <i class="fas fa-shield-alt" style="color:var(--green)"></i> Secure & Admin-Verified Marketplace
         </div>
@@ -2045,481 +2754,569 @@ async function renderCart(){
     </div>`;
 }
 
-async function chgQty(id,d){
-  const item=cart.find(c=>(c.item_id||c.id)===id); if(!item) return;
-  const newQty=(item.quantity||1)+d;
-  if(newQty<=0){ rmCart(id); return; }
-  item.quantity=newQty;
-  updBadge(); renderCart();
+function chgQty(id, d){
+  const item = cart.find(c => c.id === id);
+  if(!item) return;
+  item.qty = (item.qty||1) + d;
+  if(item.qty <= 0){ rmCart(id); return; }
+  save(SK.cart, cart);
+  updBadge();
+  renderCart();
 }
-async function rmCart(id){
-  const item=cart.find(c=>(c.item_id||c.id)===id);
-  await API.removeFromCart(id);
-  cart=cart.filter(c=>(c.item_id||c.id)!==id);
-  updBadge(); renderCart();
+function rmCart(id){
+  const item = cart.find(c => c.id === id);
+  cart = cart.filter(c => c.id !== id);
+  save(SK.cart, cart);
+  updBadge();
+  renderCart();
   if(item) toast(`${item.name} removed`);
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════
    CHECKOUT + RECEIPT
-════════════════════════════════════ */
-async function doCheckout(){
+══════════════════════════════════════════ */
+function checkout(){
   if(!cart.length){ toast('Your cart is empty!','err'); return; }
-  const sub=cart.reduce((s,c)=>s+Number(c.price)*(c.quantity||1),0);
-  const cnt=cart.reduce((s,c)=>s+(c.quantity||1),0);
+  const rctNum = 'KBM-' + Date.now().toString().slice(-8);
+  const sub = cart.reduce((s,c) => s + c.price*(c.qty||1), 0);
+  const cnt = cart.reduce((s,c) => s + (c.qty||1), 0);
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('en-KE',{day:'2-digit',month:'short',year:'numeric'});
+  const timeStr = now.toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'});
 
-  const btn=document.querySelector('.btn-chk');
-  const orig=btn?.innerHTML;
-  if(btn){ btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Processing…'; btn.disabled=true; }
+  const receipt = {
+    id: rctNum, date: dateStr, time: timeStr,
+    timestamp: now.toISOString(),
+    buyer: user?.name||'Guest',
+    buyerEmail: user?.email||'',
+    items: [...cart], total: sub, itemCount: cnt, status:'completed'
+  };
+  receipts.unshift(receipt);
+  save(SK.receipts, receipts);
+  logActivity('purchase', `Order ${rctNum} — KSh ${sub.toLocaleString()} by ${user?.name||'Guest'}`, user?.email||'');
 
-  const res=await API.checkout({
-    items:cart.map(c=>({item_id:c.item_id||c.id,quantity:c.quantity||1,price:Number(c.price)})),
-    total:sub
-  });
-
-  if(btn){ btn.innerHTML=orig; btn.disabled=false; }
-  if(!res.ok){ toast(res.data.error||'Checkout failed','err'); return; }
-
-  const rctNum=res.data.order_ref||'KBM-'+Date.now().toString().slice(-8);
-  const now=new Date();
-  const dateStr=now.toLocaleDateString('en-KE',{day:'2-digit',month:'short',year:'numeric'});
-  const timeStr=now.toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'});
-
-  $('rct-num').textContent='#'+rctNum;
-  $('rct-items').innerHTML=cart.map(item=>`
+  document.getElementById('rct-num').textContent = '#' + rctNum;
+  document.getElementById('rct-items').innerHTML = cart.map(item => `
     <div class="rct-item-row">
       <div class="rct-ir-l">
-        <div class="rct-ir-emoji">${item.image_url?`<img src="${item.image_url}" style="width:100%;height:100%;object-fit:cover;border-radius:8px">`:`<span>${item.emoji||'📦'}</span>`}</div>
-        <div><div class="rct-ir-name">${item.name}</div><div class="rct-ir-qty">${item.quantity||1}× @ KSh ${Number(item.price).toLocaleString()}</div></div>
+        <div class="rct-ir-emoji">${item.image ? `<img src="${item.image}" style="width:100%;height:100%;object-fit:cover;border-radius:8px">` : `<span>${item.emoji||'📦'}</span>`}</div>
+        <div>
+          <div class="rct-ir-name">${item.name}</div>
+          <div class="rct-ir-qty">${item.qty||1}× @ KSh ${item.price.toLocaleString()}</div>
+        </div>
       </div>
-      <div class="rct-ir-price">KSh ${(Number(item.price)*(item.quantity||1)).toLocaleString()}</div>
+      <div class="rct-ir-price">KSh ${(item.price*(item.qty||1)).toLocaleString()}</div>
     </div>`).join('');
-  $('rct-totals').innerHTML=`
+
+  document.getElementById('rct-totals').innerHTML = `
     <div class="rct-tot-row"><span>Subtotal (${cnt} items)</span><span class="rct-tv">KSh ${sub.toLocaleString()}</span></div>
     <div class="rct-tot-row"><span>Delivery</span><span class="rct-tv" style="color:var(--green)">Cash on Delivery</span></div>
+    <div class="rct-tot-row"><span>Discount</span><span class="rct-tv" style="color:var(--green)">KSh 0</span></div>
     <div class="rct-tot-row"><span>Total Payable</span><span class="rct-tv">KSh ${sub.toLocaleString()}</span></div>`;
-  $('rct-info').innerHTML=`
+
+  document.getElementById('rct-info').innerHTML = `
     <div class="rct-info-row"><span>Buyer</span><b>${user?.name||'Guest'}</b></div>
     <div class="rct-info-row"><span>Email</span><b>${user?.email||''}</b></div>
     <div class="rct-info-row"><span>Date</span><b>${dateStr}</b></div>
     <div class="rct-info-row"><span>Time</span><b>${timeStr}</b></div>
     <div class="rct-info-row"><span>Payment</span><b>Cash on Delivery</b></div>
     <div class="rct-info-row"><span>Verified By</span><b>KabiangaMarket Admin ✅</b></div>`;
-  const bars=$('rct-bars'); bars.innerHTML='';
-  [3,1,4,1,5,9,2,6,5,3,5,8,9,7,9,3,2,3,8,4,6,2,6,4,3,3,8,3,2,7,9,5,0,2,8,8,4,1,9,7].forEach(h=>{
-    const b=document.createElement('div'); b.className='rct-bar'; b.style.height=(18+h*2)+'px'; bars.appendChild(b);
-  });
-  $('rct-bc-num').textContent=rctNum+' 0000 0000';
-  $('rct-ov').classList.add('open');
-  document.body.style.overflow='hidden';
-  cart=[]; updBadge();
+
+  const bars = document.getElementById('rct-bars');
+  if(bars){
+    bars.innerHTML = '';
+    [3,1,4,1,5,9,2,6,5,3,5,8,9,7,9,3,2,3,8,4,6,2,6,4,3,3,8,3,2,7,9,5,0,2,8,8,4,1,9,7].forEach(h => {
+      const b = document.createElement('div');
+      b.className = 'rct-bar';
+      b.style.height = (18+h*2)+'px';
+      bars.appendChild(b);
+    });
+  }
+  const bcNum = document.getElementById('rct-bc-num');
+  if(bcNum) bcNum.textContent = rctNum.replace('KBM-','')+' 0000 0000 0000';
+
+  document.getElementById('rct-ov').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  cart = []; save(SK.cart, cart); updBadge();
   toast('Order placed! Receipt saved ✓','suc');
 }
 
-function checkout(){ doCheckout(); }
-function closeReceipt(){ $('rct-ov').classList.remove('open'); document.body.style.overflow=''; renderCart(); }
+function closeReceipt(){
+  document.getElementById('rct-ov').classList.remove('open');
+  document.body.style.overflow = '';
+  renderCart();
+}
 
 function downloadReceipt(){
-  const rctNum=$('rct-num').textContent.replace('#','');
-  const box=$('rct-box');
-  const w=window.open('','_blank');
+  const rctNum = document.getElementById('rct-num').textContent.replace('#','');
+  const box = document.getElementById('rct-box');
+  const w = window.open('','_blank');
   w.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Receipt ${rctNum}</title>
   <style>body{font-family:sans-serif;max-width:480px;margin:0 auto;padding:20px}
   .rct-head{background:linear-gradient(135deg,#080f09,#163524);padding:24px;text-align:center;border-radius:12px 12px 0 0}
   .rct-title{color:#fff;font-size:22px;font-weight:800}.rct-body{border:1px solid #ddd;padding:20px;border-top:none;border-radius:0 0 12px 12px}
-  .rct-info-row,.rct-tot-row,.rct-item-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eee;font-size:13px}
+  .rct-item-row,.rct-tot-row,.rct-info-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eee;font-size:13px}
   @media print{.no-print{display:none}}</style></head><body>
-  <div class="rct-head"><div class="rct-title">✓ Order Confirmed!</div><div style="color:rgba(255,255,255,.5);font-size:12px;margin-top:4px">KabiangaMarket</div></div>
+  <div class="rct-head"><div class="rct-title">✓ Order Confirmed!</div><div style="color:rgba(255,255,255,.5);font-size:12px;margin-top:4px">KabiangaMarket Receipt</div></div>
   <div class="rct-body">
-    <div style="text-align:center;margin-bottom:18px"><div style="font-size:10px;text-transform:uppercase;color:#999">Receipt</div><div style="font-size:22px;font-weight:800;color:#163524;margin-top:4px">${rctNum}</div></div>
+    <div style="text-align:center;margin-bottom:18px">
+      <div style="font-size:10px;text-transform:uppercase;color:#999">Receipt Number</div>
+      <div style="font-size:22px;font-weight:800;color:#163524;margin-top:4px">${rctNum}</div>
+    </div>
     ${box.querySelector('#rct-items').innerHTML}
     <hr style="margin:14px 0">${box.querySelector('#rct-totals').innerHTML}
     <hr style="margin:14px 0">${box.querySelector('#rct-info').innerHTML}
-    <div style="text-align:center;margin-top:18px;font-size:11px;color:#aaa">Thank you · KabiangaMarket · University of Kabianga</div>
-    <div class="no-print" style="margin-top:16px;text-align:center"><button onclick="window.print()" style="padding:10px 24px;background:#163524;color:#fff;border:none;border-radius:8px;cursor:pointer">🖨️ Print</button></div>
+    <div style="text-align:center;margin-top:18px;font-size:11px;color:#aaa">Thank you for shopping at KabiangaMarket · University of Kabianga</div>
+    <div class="no-print" style="margin-top:16px;text-align:center">
+      <button onclick="window.print()" style="padding:10px 24px;background:#163524;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:14px">🖨️ Print</button>
+    </div>
   </div></body></html>`);
   w.document.close();
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════
    ANALYTICS
-════════════════════════════════════ */
-async function renderAnalytics(){
-  const kv=(id,v)=>{ const el=$(id); if(el) el.textContent=v; };
+══════════════════════════════════════════ */
+function renderAnalytics(){
+  const approved = items.filter(i => i.status === 'approved');
+  const mktVal   = approved.reduce((s,i) => s+i.price, 0);
+  const el = id => document.getElementById(id);
+  if(el('kv-lst')) el('kv-lst').textContent = approved.length;
+  if(el('kv-val')) el('kv-val').textContent = 'KSh ' + mktVal.toLocaleString();
+  if(el('kv-crt')) el('kv-crt').textContent = cart.reduce((s,c)=>s+(c.qty||1),0);
 
-  // Update KPIs from live items
-  kv('kv-lst', items.length);
-  const totalVal = items.reduce((s,i)=>s+Number(i.price),0);
-  kv('kv-val','KSh '+totalVal.toLocaleString());
-  kv('kv-crt', cart.reduce((s,c)=>s+(c.quantity||1),0));
-
-  // Orders
-  const res=await API.getOrders();
-  const orders=res.ok?(res.data.orders||[]):[];
-
-  // Bar chart
-  const cats={};
-  items.forEach(i=>{ cats[i.category]=(cats[i.category]||0)+1; });
-  const bw=$('bar-wrap');
-  if(bw){
-    const max=Math.max(...Object.values(cats),1);
-    const colors=['#3d8b5e','#d4930a','#7c3aed','#2563eb','#dc2626','#16a34a','#f97316','#06b6d4'];
-    bw.innerHTML=Object.entries(cats).map(([cat,cnt],i)=>`
+  const cats2  = ['electronics','books','clothing','furniture','household','other'];
+  const catCnts = cats2.map(c => approved.filter(i => i.cat===c).length);
+  const maxC   = Math.max(...catCnts, 1);
+  const barColors = ['#2d6a47','#d97706','#ec4899','#22c55e','#8b5cf6','#f97316'];
+  const barWrap = el('bar-wrap');
+  if(barWrap){
+    barWrap.innerHTML = cats2.map((c,i) => `
       <div class="bc">
-        <div class="b-bar" data-n="${cnt}" style="height:${Math.round(cnt/max*120)+5}px;background:${colors[i%colors.length]}"></div>
-        <div class="b-lbl">${catEmoji[cat]||'🎒'}</div>
+        <div class="b-bar" data-n="${catCnts[i]}" style="height:${Math.max(catCnts[i]/maxC*100,5)}%;background:${barColors[i]}"></div>
+        <div class="b-lbl">${['📱','📚','👗','🛋️','🏠','🎒'][i]}</div>
       </div>`).join('');
   }
 
-  // Donut
-  const svg=$('d-svg'), leg=$('d-leg');
-  if(svg&&leg&&Object.keys(cats).length){
-    const total=Object.values(cats).reduce((a,b)=>a+b,0);
-    const colors=['#3d8b5e','#d4930a','#7c3aed','#2563eb','#dc2626','#16a34a','#f97316','#06b6d4'];
-    let offset=25;
-    svg.innerHTML='<circle cx="18" cy="18" r="15.9" fill="transparent" stroke="var(--bdr)" stroke-width="4"/>';
-    Object.entries(cats).forEach(([cat,cnt],i)=>{
-      const pct=(cnt/total)*100;
-      const circ=2*Math.PI*15.9;
-      const seg=document.createElementNS('http://www.w3.org/2000/svg','circle');
-      seg.setAttribute('cx','18');seg.setAttribute('cy','18');seg.setAttribute('r','15.9');
-      seg.setAttribute('fill','transparent');seg.setAttribute('stroke',colors[i%colors.length]);
-      seg.setAttribute('stroke-width','4');
-      seg.setAttribute('stroke-dasharray',`${(pct/100)*circ} ${circ}`);
-      seg.setAttribute('stroke-dashoffset',`${-((offset-25)/100)*circ}`);
-      svg.appendChild(seg);
-      offset+=pct;
+  const colors = ['#2d6a47','#d97706','#ec4899','#22c55e','#8b5cf6','#f97316'];
+  const total  = catCnts.reduce((s,v)=>s+v,0) || 1;
+  let offset   = 25;
+  const dsvg   = el('d-svg');
+  if(dsvg){
+    const circles = cats2.map((c,i) => {
+      const pct  = catCnts[i]/total*100;
+      const dash = `${pct} ${100-pct}`;
+      const circ = `<circle cx="18" cy="18" r="15.9" fill="transparent" stroke="${colors[i]}" stroke-width="4" stroke-dasharray="${dash}" stroke-dashoffset="${-offset}" stroke-linecap="round"/>`;
+      offset += pct;
+      return circ;
     });
-    leg.innerHTML=Object.entries(cats).map(([cat,cnt],i)=>`
-      <div class="dl-r">
-        <div class="dl-l"><div class="dl-dot" style="background:${colors[i%colors.length]}"></div>${catEmoji[cat]||'🎒'} ${cat}</div>
-        <div class="dl-v">${cnt}</div>
-      </div>`).join('');
+    dsvg.innerHTML = `<circle cx="18" cy="18" r="15.9" fill="transparent" stroke="var(--bdr)" stroke-width="4"/>` + circles.join('');
   }
+  const dleg = el('d-leg');
+  if(dleg) dleg.innerHTML = cats2.map((c,i)=>`<div class="dl-r"><div class="dl-l"><div class="dl-dot" style="background:${colors[i]}"></div>${c}</div><div class="dl-v">${catCnts[i]}</div></div>`).join('');
 
-  // Table
-  const tb=$('t-body');
-  if(tb){
-    tb.innerHTML=items.slice(0,10).map(item=>`
-      <div class="t-row">
-        <div style="font-weight:600">${item.name}</div>
-        <div>${item.emoji||''} ${item.category}</div>
-        <div>KSh ${Number(item.price).toLocaleString()}</div>
-        <div><span class="t-st ${item.status==='approved'?'st-a':'st-p'}">${item.status}</span></div>
-      </div>`).join('');
-  }
+  const tbody = el('t-body');
+  if(tbody) tbody.innerHTML = approved.slice(0,8).map(item=>`
+    <div class="t-row">
+      <div style="font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${item.name}</div>
+      <div>${item.cat}</div>
+      <div style="font-family:'DM Mono',monospace">KSh ${item.price.toLocaleString()}</div>
+      <div><span class="t-st st-a">Approved</span></div>
+    </div>`).join('');
 }
 
-/* ════════════════════════════════════
-   CHAT
-════════════════════════════════════ */
-async function openChat(itemId){
-  if(!user){ toast('Please log in to chat','warn'); nav('login'); return; }
-  const item=items.find(i=>i.id===itemId); if(!item) return;
-  chatItemId=itemId;
-  $('ch-name').textContent=item.name;
-  $('ch-price').textContent='KSh '+Number(item.price).toLocaleString();
-  const th=$('ch-thumb');
-  if(item.image_url) th.innerHTML=`<img src="${item.image_url}" style="width:100%;height:100%;object-fit:cover">`; else th.textContent=item.emoji||'📦';
-  $('chat-ov').classList.add('open');
-  document.body.style.overflow='hidden';
-
-  const msgs=$('chat-msgs'); msgs.innerHTML='';
-  const res=await API.getMessages(itemId);
-  const msgList=res.ok?(res.data.messages||[]):[];
-  if(!msgList.length){
-    addChatMsg('Hi! I saw your listing. Is this item still available?','me',new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'}));
-    setTimeout(()=>{
-      addChatMsg(autoReplies[Math.floor(Math.random()*autoReplies.length)],'them',new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'}));
-    },800);
-  } else {
-    msgList.forEach(m=>{
-      const isMe=m.sender_id===user?.id;
-      addChatMsg(m.message,isMe?'me':'them',new Date(m.created_at).toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'}));
-    });
-  }
-}
-
-function addChatMsg(text,side,time){
-  const msgs=$('chat-msgs');
-  const d=document.createElement('div'); d.className='msg '+side;
-  d.innerHTML=`<div class="mb">${text}</div><div class="mt">${time}</div>`;
-  msgs.appendChild(d);
-  msgs.scrollTop=msgs.scrollHeight;
-}
-
-async function sendMsg(){
-  const ci=$('ci'); const text=ci.value.trim(); if(!text) return; ci.value='';
-  const t=new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'});
-  addChatMsg(text,'me',t);
-  const item=items.find(i=>i.id===chatItemId);
-  if(item?.user_id) await API.sendMessage({item_id:chatItemId,receiver_id:item.user_id,message:text});
-  setTimeout(()=>{
-    addChatMsg(autoReplies[Math.floor(Math.random()*autoReplies.length)],'them',new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'}));
-  },1000+Math.random()*800);
-}
-
-function closeChat(){ $('chat-ov').classList.remove('open'); document.body.style.overflow=''; chatItemId=null; }
-function closeChatOut(e){ if(e.target===$('chat-ov')) closeChat(); }
-
-/* ════════════════════════════════════
-   IMAGE UPLOAD
-════════════════════════════════════ */
+/* ══════════════════════════════════════════
+   IMAGE HANDLING
+══════════════════════════════════════════ */
 function handleImgSelect(input){
-  const file=input.files[0]; if(!file) return;
-  if(file.size>5*1024*1024){ toast('Image must be under 5MB','err'); return; }
-  const reader=new FileReader();
-  reader.onload=e=>{
-    pendingImage=e.target.result;
-    const preview=$('img-drop');
-    if(preview){
-      preview.innerHTML=`
-        <img src="${pendingImage}" style="width:100%;height:100%;object-fit:cover;border-radius:14px">
-        <button onclick="clearImgPreview();event.stopPropagation()" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;border:none;border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:14px">×</button>`;
-    }
-  };
+  const file = input.files[0];
+  if(!file) return;
+  if(file.size > 10*1024*1024){ toast('Image too large (max 10MB)','err'); return; }
+  const reader = new FileReader();
+  reader.onload = e => showImgPreview(e.target.result);
   reader.readAsDataURL(file);
 }
-
-function clearImgPreview(){
-  pendingImage=null;
-  const drop=$('img-drop');
-  if(drop) drop.innerHTML=`<div class="id-ico"><i class="fas fa-camera"></i></div><div class="id-t">Click or drag & drop a photo</div><div class="id-s">PNG, JPG, WEBP · max 5MB</div>`;
-  const inp=$('p-img'); if(inp) inp.value='';
+function showImgPreview(dataUrl){
+  pendingImage = dataUrl;
+  const drop = document.getElementById('img-drop');
+  if(!drop) return;
+  drop.innerHTML = `<div class="img-preview-wrap"><img src="${dataUrl}" class="img-preview"><button class="img-preview-del" onclick="clearImg(event)"><i class="fas fa-times"></i></button></div>`;
+  drop.style.padding = '0';
 }
-
-function imgDragOver(e){ e.preventDefault(); $('img-drop')?.classList.add('drag-over'); }
-function imgDragLeave(e){ $('img-drop')?.classList.remove('drag-over'); }
+function clearImg(e){
+  if(e && e.stopPropagation) e.stopPropagation();
+  pendingImage = null;
+  const drop = document.getElementById('img-drop');
+  if(!drop) return;
+  drop.style.padding = '';
+  drop.innerHTML = '<div class="id-ico"><i class="fas fa-camera"></i></div><div class="id-t">Click or drag & drop a photo</div><div class="id-s">PNG, JPG, WEBP · max 10MB</div>';
+  const fi = document.getElementById('p-img');
+  if(fi) fi.value = '';
+}
+function imgDragOver(e){ e.preventDefault(); document.getElementById('img-drop')?.classList.add('drag-over'); }
+function imgDragLeave(){ document.getElementById('img-drop')?.classList.remove('drag-over'); }
 function imgDrop(e){
-  e.preventDefault(); $('img-drop')?.classList.remove('drag-over');
-  const file=e.dataTransfer.files[0];
-  if(file&&file.type.startsWith('image/')){ handleImgSelect({files:[file]}); }
+  e.preventDefault();
+  document.getElementById('img-drop')?.classList.remove('drag-over');
+  const file = e.dataTransfer.files[0];
+  if(file){ const r=new FileReader(); r.onload=ev=>showImgPreview(ev.target.result); r.readAsDataURL(file); }
 }
 
-/* ════════════════════════════════════
-   ADMIN — Dashboard
-════════════════════════════════════ */
-async function loadAdminDashboard(){
-  const res=await API.admin.getStats();
-  if(!res.ok) return;
-  const s=res.data.stats;
-
-  const kv=(id,v)=>{ const el=$(id); if(el) el.textContent=v; };
-  kv('akpi-total', s.total_items);
-  kv('akpi-pending', s.pending_items);
-  kv('akpi-pending-users', s.pending_users);
-  kv('akpi-approved', s.approved_items);
-  kv('akpi-receipts', s.total_orders);
-  kv('akpi-revenue','KSh '+Number(s.revenue||0).toLocaleString());
-
-  // Also update ad-* ids used in some templates
-  kv('ad-tusers',s.total_users); kv('ad-pitems',s.pending_items);
-  kv('ad-pusers',s.pending_users); kv('ad-rev','KSh '+Number(s.revenue||0).toLocaleString());
-  kv('ad-titems',s.total_items); kv('ad-torders',s.total_orders);
-
-  // Recent items table
-  const tb=$('admin-recent-table');
-  if(tb && s.recent_items){
-    tb.innerHTML=s.recent_items.map(i=>`
-      <div class="t-row">
-        <div style="font-weight:600">${i.name}</div>
-        <div>${i.seller||'—'}</div>
-        <div>KSh ${Number(i.price||0).toLocaleString()}</div>
-        <div><span class="t-st ${i.status==='approved'?'st-a':i.status==='pending'?'st-p':'st-s'}">${i.status}</span></div>
-      </div>`).join('');
-  }
+/* ══════════════════════════════════════════
+   CHAT
+══════════════════════════════════════════ */
+function openChat(id){
+  chatItemId = id;
+  const item = items.find(i => i.id === id);
+  if(!item) return;
+  const ch = document.getElementById('ch-thumb'); if(ch) ch.textContent = item.emoji||'🎒';
+  const cn = document.getElementById('ch-name');  if(cn) cn.textContent = item.name;
+  const cp = document.getElementById('ch-price'); if(cp) cp.textContent = 'KSh '+item.price.toLocaleString();
+  chatHistories[id] = chatHistories[id] || [{
+    from:'seller',
+    text:`Hi! I\'m selling ${item.name} for KSh ${item.price.toLocaleString()}. Feel free to ask questions!`,
+    time: new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'})
+  }];
+  renderChat();
+  document.getElementById('chat-ov').classList.add('open');
+}
+function closeChat(){ document.getElementById('chat-ov').classList.remove('open'); }
+function closeChatOut(e){ if(e.target.id==='chat-ov') closeChat(); }
+function renderChat(){
+  const msgs = chatHistories[chatItemId] || [];
+  const el   = document.getElementById('chat-msgs');
+  if(!el) return;
+  el.innerHTML = msgs.map(m=>`
+    <div class="msg ${m.from==='me'?'me':'them'}">
+      <div class="mb">${m.text}</div>
+      <div class="mt">${m.time}</div>
+    </div>`).join('');
+  el.scrollTop = el.scrollHeight;
+}
+function sendMsg(){
+  const ci  = document.getElementById('ci');
+  const txt = ci?.value.trim();
+  if(!txt) return;
+  const t = new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'});
+  chatHistories[chatItemId] = chatHistories[chatItemId] || [];
+  chatHistories[chatItemId].push({ from:'me', text:txt, time:t });
+  ci.value = '';
+  renderChat();
+  setTimeout(() => {
+    chatHistories[chatItemId].push({
+      from:'seller',
+      text: autoReplies[Math.floor(Math.random()*autoReplies.length)],
+      time: new Date().toLocaleTimeString('en-KE',{hour:'2-digit',minute:'2-digit'})
+    });
+    renderChat();
+  }, 1200);
 }
 
-/* ── Admin Items ── */
-async function loadAdminItems(filter){
-  if(filter!==undefined) adminItemFilter=filter;
-  const res=await API.admin.getItems(adminItemFilter);
-  if(!res.ok) return;
-  renderAdminItems(res.data.items||[]);
+/* ══════════════════════════════════════════
+   ADMIN — DASHBOARD
+══════════════════════════════════════════ */
+function renderAdminDashboard(){
+  const pending  = items.filter(i => i.status==='pending').length;
+  const approved = items.filter(i => i.status==='approved').length;
+  const pendingU = users.filter(u => u.status==='pending').length;
+  const rev      = receipts.reduce((s,r) => s+(r.total||0), 0);
+
+  const el = id => document.getElementById(id);
+  if(el('akpi-total'))         el('akpi-total').textContent = items.length;
+  if(el('akpi-pending'))       el('akpi-pending').textContent = pending;
+  if(el('akpi-approved'))      el('akpi-approved').textContent = approved;
+  if(el('akpi-receipts'))      el('akpi-receipts').textContent = receipts.length;
+  if(el('akpi-revenue'))       el('akpi-revenue').textContent = 'KSh '+rev.toLocaleString();
+  if(el('akpi-pending-users')) el('akpi-pending-users').textContent = pendingU;
+  if(el('admin-nav-email'))    el('admin-nav-email').textContent = ADMIN_EMAIL;
 }
 
-function filterAdminItems(filter,btn){
-  adminItemFilter=filter;
-  $$('.af-filter').forEach(b=>b.classList.remove('on'));
+/* ══════════════════════════════════════════
+   ADMIN — ITEMS
+══════════════════════════════════════════ */
+function filterAdminItems(filter, btn){
+  adminItemFilter = filter;
+  document.querySelectorAll('.af-filter').forEach(b => b.classList.remove('on'));
   if(btn) btn.classList.add('on');
-  loadAdminItems(filter);
+  renderAdminItems();
 }
 
-function renderAdminItems(list){
-  const container=$('admin-items-list'); if(!container) return;
+function renderAdminItems(){
+  const search = (document.getElementById('admin-search')?.value||'').toLowerCase();
+  let list = [...items];
+  if(adminItemFilter !== 'all') list = list.filter(i => i.status===adminItemFilter);
+  if(search) list = list.filter(i => i.name.toLowerCase().includes(search)||(i.seller||'').toLowerCase().includes(search));
+
+  const container = document.getElementById('admin-items-list');
+  if(!container) return;
   if(!list.length){
-    container.innerHTML=`<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">📦</div><div style="font-weight:700;color:var(--tx1)">No items found</div></div>`;
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">📦</div><div style="font-weight:700;color:var(--tx1)">No items found</div></div>`;
     return;
   }
-  container.innerHTML=list.map(item=>{
-    const imgHtml=item.image_url
-      ? `<img src="${item.image_url}" style="width:100%;height:100%;object-fit:cover">`
-      : `<span style="font-size:28px">${item.emoji||'📦'}</span>`;
-    const pill=`<span class="item-status-pill ${item.status==='approved'?'isp-approved':item.status==='rejected'?'isp-rejected':'isp-pending'}">${item.status}</span>`;
-    const appBtn=item.status!=='approved'?`<button class="btn-approve" onclick="adminApproveItem(${item.id})"><i class="fas fa-check"></i> Approve</button>`:'';
-    const rejBtn=item.status!=='rejected'?`<button class="btn-reject" onclick="adminRejectItem(${item.id})"><i class="fas fa-times"></i> Reject</button>`:'';
+  container.innerHTML = list.map(item => {
+    const statusPill = item.status==='approved'
+      ? `<span class="item-status-pill isp-approved">✅ Approved</span>`
+      : item.status==='pending'
+        ? `<span class="item-status-pill isp-pending">⏳ Pending</span>`
+        : `<span class="item-status-pill isp-sold">🏷️ Rejected</span>`;
+    const imgHtml = item.image
+      ? `<img src="${item.image}" style="width:100%;height:100%;object-fit:cover">`
+      : `<span style="font-size:26px">${item.emoji||'🎒'}</span>`;
+    const approveBtn = item.status!=='approved' ? `<button class="btn-approve" onclick="adminApproveItem(${item.id})"><i class="fas fa-check"></i> Approve</button>` : '';
+    const rejectBtn  = item.status==='pending'   ? `<button class="btn-reject"  onclick="adminRejectItem(${item.id})"><i class="fas fa-times"></i> Reject</button>` : '';
     return `
     <div class="admin-item-row" id="aitem-${item.id}">
       <div class="admin-item-img">${imgHtml}</div>
       <div class="admin-item-info">
-        <div class="admin-item-name">${item.name} ${pill}</div>
-        <div class="admin-item-meta">📂 ${item.category} · 📍 ${item.location||'N/A'} · Seller: ${item.seller_name||'Anonymous'}</div>
-        <div class="admin-item-price">KSh ${Number(item.price).toLocaleString()}</div>
+        <div class="admin-item-name">${item.name} ${statusPill}</div>
+        <div class="admin-item-meta">By ${item.seller||'Unknown'} · ${item.loc||''} · ${item.postedAt||''}</div>
+        <div class="admin-item-price">KSh ${item.price.toLocaleString()}</div>
       </div>
       <div class="admin-item-acts">
-        ${appBtn}${rejBtn}
+        ${approveBtn}${rejectBtn}
         <button class="btn-del-item" onclick="adminDeleteItem(${item.id})"><i class="fas fa-trash"></i></button>
       </div>
     </div>`;
   }).join('');
 }
 
-async function adminApproveItem(id){
-  const res=await API.admin.approveItem(id);
-  toast(res.ok?(res.data.message||'Item approved ✅'):(res.data.error||'Failed'),res.ok?'suc':'err');
-  if(res.ok){ loadAdminItems(); loadAdminDashboard(); }
+function adminApproveItem(id){
+  const item = items.find(i => i.id===id); if(!item) return;
+  item.status = 'approved';
+  save(SK.items, items);
+  logActivity('item_approved', `Admin approved: "${item.name}"`, ADMIN_EMAIL);
+  toast(`"${item.name}" approved and live! ✅`,'suc');
+  renderAdminItems(); renderAdminDashboard();
 }
-async function adminRejectItem(id){
-  const res=await API.admin.rejectItem(id);
-  toast(res.ok?(res.data.message||'Item rejected'):(res.data.error||'Failed'),res.ok?'warn':'err');
-  if(res.ok){ loadAdminItems(); loadAdminDashboard(); }
+function adminRejectItem(id){
+  const item = items.find(i => i.id===id); if(!item) return;
+  item.status = 'rejected';
+  save(SK.items, items);
+  logActivity('item_rejected', `Admin rejected: "${item.name}"`, ADMIN_EMAIL);
+  toast(`"${item.name}" rejected`,'warn');
+  renderAdminItems(); renderAdminDashboard();
 }
 async function adminDeleteItem(id){
-  if(!confirm('Delete this item? This cannot be undone.')) return;
-  const res=await API.admin.deleteItem(id);
-  toast(res.ok?'Item deleted':(res.data.error||'Failed'),res.ok?'warn':'err');
-  if(res.ok){ loadAdminItems(); loadAdminDashboard(); }
+  const item = items.find(i => i.id===id);
+  if(!item || !confirm(`Delete "${item.name}"? This cannot be undone.`)) return;
+  if(_backendOnline) {
+    const r = await Api.del(`/admin/items/${id}`);
+    if(r && r.success) {
+      items = items.filter(i => i.id!==id); save(SK.items, items);
+      toast(`"${item.name}" deleted`,'warn');
+      renderAdminItems(); renderAdminDashboard(); return;
+    }
+    if(r && !r.success) { toast(r.message || 'Failed to delete item','err'); return; }
+  }
+  items = items.filter(i => i.id!==id);
+  save(SK.items, items);
+  toast(`"${item.name}" deleted`,'warn');
+  renderAdminItems(); renderAdminDashboard();
 }
 
-/* ── Admin Users ── */
-async function loadAdminUsers(filter){
-  if(filter!==undefined) adminUserFilter=filter;
-  const res=await API.admin.getUsers(adminUserFilter);
-  if(!res.ok) return;
-  renderAdminUsers(res.data.users||[]);
-}
-
-function filterAdminUsers(filter,btn){
-  adminUserFilter=filter;
-  $$('.aur-ft').forEach(b=>b.classList.remove('on'));
+/* ══════════════════════════════════════════
+   ADMIN — USERS
+══════════════════════════════════════════ */
+function filterAdminUsers(filter, btn){
+  adminUserFilter = filter;
+  document.querySelectorAll('.aur-ft').forEach(b => b.classList.remove('on'));
   if(btn) btn.classList.add('on');
-  loadAdminUsers(filter);
+  renderAdminUsers();
 }
 
-function renderAdminUsers(list){
-  const container=$('admin-users-list'); if(!container) return;
+function renderAdminUsers(){
+  let list = [...users];
+  if(adminUserFilter !== 'all') list = list.filter(u => u.status===adminUserFilter);
+
+  const container = document.getElementById('admin-users-list');
+  if(!container) return;
   if(!list.length){
-    const msgs={pending:'🎉 No pending registrations!',approved:'No approved users.',rejected:'No rejected users.',all:'No users registered.'};
-    container.innerHTML=`<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">👥</div><div style="font-weight:700;color:var(--tx1)">${msgs[adminUserFilter]||'No users found.'}</div></div>`;
+    const msgs = {
+      pending: '🎉 No pending user registrations. All caught up!',
+      approved: 'No approved users yet.',
+      rejected: 'No rejected users.',
+      all: 'No users registered yet.'
+    };
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">👥</div><div style="font-weight:700;color:var(--tx1)">${msgs[adminUserFilter]||'No users found.'}</div></div>`;
     return;
   }
-  container.innerHTML=list.map(u=>{
-    const ini=u.name.split(' ').slice(0,2).map(n=>n[0]).join('').toUpperCase();
-    const pill=u.status==='approved'?`<span class="aur-pill aur-approved">✅ Approved</span>`:u.status==='rejected'?`<span class="aur-pill aur-rejected">❌ Rejected</span>`:`<span class="aur-pill aur-pending">⏳ Pending</span>`;
-    const appBtn=u.status!=='approved'?`<button class="btn-aur-ok" onclick="adminApproveUser(${u.id})"><i class="fas fa-user-check"></i> Approve</button>`:'';
-    const rejBtn=u.status!=='rejected'?`<button class="btn-aur-no" onclick="adminRejectUser(${u.id})"><i class="fas fa-user-times"></i> Reject</button>`:'';
+  container.innerHTML = list.map(u => {
+    const ini = u.name.split(' ').slice(0,2).map(n=>n[0]).join('').toUpperCase();
+    const pill = u.status==='approved'
+      ? `<span class="aur-pill aur-approved">✅ Approved</span>`
+      : u.status==='rejected'
+        ? `<span class="aur-pill aur-rejected">❌ Rejected</span>`
+        : `<span class="aur-pill aur-pending">⏳ Pending</span>`;
+    const approveBtn = u.status!=='approved' ? `<button class="btn-aur-ok" onclick="adminApproveUser(${u.id})"><i class="fas fa-user-check"></i> Approve</button>` : '';
+    const rejectBtn  = u.status!=='rejected'  ? `<button class="btn-aur-no" onclick="adminRejectUser(${u.id})"><i class="fas fa-user-times"></i> Reject</button>` : '';
+    const deleteBtn  = `<button class="btn-aur-del" onclick="adminDeleteUser(${u.id})" title="Delete user"><i class="fas fa-trash"></i></button>`;
+    const social = u.socialProvider ? `<span style="font-size:10px;color:var(--g4);margin-left:6px">via ${u.socialProvider}</span>` : '';
     return `
     <div class="aur" id="auser-${u.id}">
       <div class="aur-av">${ini}</div>
       <div class="aur-info">
-        <div class="aur-name">${u.name} ${pill}</div>
+        <div class="aur-name">${u.name} ${pill}${social}</div>
         <div class="aur-email">${u.email}</div>
-        <div class="aur-since">Registered: ${u.registered_at?new Date(u.registered_at).toLocaleDateString('en-KE'):'—'}</div>
+        <div class="aur-since">Registered: ${u.registeredAt||'—'}</div>
       </div>
-      <div class="aur-acts">
-        ${appBtn}${rejBtn}
-        <button class="btn-aur-del" onclick="adminDeleteUser(${u.id})" title="Delete"><i class="fas fa-trash"></i></button>
-      </div>
+      <div class="aur-acts">${approveBtn}${rejectBtn}${deleteBtn}</div>
     </div>`;
   }).join('');
 }
 
 async function adminApproveUser(uid){
-  const res=await API.admin.approveUser(uid);
-  toast(res.ok?(res.data.message||'User approved ✅'):(res.data.error||'Failed'),res.ok?'suc':'err');
-  if(res.ok){ loadAdminUsers(); loadAdminDashboard(); }
+  const u = users.find(u => u.id===uid); if(!u) return;
+  if(_backendOnline) {
+    const r = await Api.post(`/admin/users/${uid}/approve`);
+    if(r && r.success) {
+      u.status = 'approved'; save(SK.users, users);
+      logActivity('user_approved', `Admin approved user: ${u.name} (${u.email})`, ADMIN_EMAIL);
+      toast(`${u.name} approved! They can now log in. ✅`,'suc');
+      renderAdminUsers(); renderAdminDashboard(); return;
+    }
+    if(r && !r.success) { toast(r.message || 'Failed to approve user','err'); return; }
+  }
+  u.status = 'approved'; save(SK.users, users);
+  logActivity('user_approved', `Admin approved user: ${u.name} (${u.email})`, ADMIN_EMAIL);
+  toast(`${u.name} approved! They can now log in. ✅`,'suc');
+  renderAdminUsers(); renderAdminDashboard();
 }
 async function adminRejectUser(uid){
-  const res=await API.admin.rejectUser(uid);
-  toast(res.ok?(res.data.message||'User rejected'):(res.data.error||'Failed'),res.ok?'warn':'err');
-  if(res.ok){ loadAdminUsers(); loadAdminDashboard(); }
+  const u = users.find(u => u.id===uid); if(!u) return;
+  if(_backendOnline) {
+    const r = await Api.post(`/admin/users/${uid}/reject`);
+    if(r && r.success) {
+      u.status = 'rejected'; save(SK.users, users);
+      logActivity('user_rejected', `Admin rejected user: ${u.name}`, ADMIN_EMAIL);
+      toast(`${u.name}'s account rejected`,'warn');
+      renderAdminUsers(); renderAdminDashboard(); return;
+    }
+    if(r && !r.success) { toast(r.message || 'Failed to reject user','err'); return; }
+  }
+  u.status = 'rejected'; save(SK.users, users);
+  logActivity('user_rejected', `Admin rejected user: ${u.name}`, ADMIN_EMAIL);
+  toast(`${u.name}'s account rejected`,'warn');
+  renderAdminUsers(); renderAdminDashboard();
 }
 async function adminDeleteUser(uid){
-  if(!confirm('Delete this user and all their data?')) return;
-  const res=await API.admin.deleteUser(uid);
-  toast(res.ok?'User deleted':(res.data.error||'Failed'),res.ok?'warn':'err');
-  if(res.ok){ loadAdminUsers(); loadAdminDashboard(); }
+  const u = users.find(u => u.id===uid);
+  if(!u || !confirm(`Delete user "${u.name}" (${u.email})? This cannot be undone.`)) return;
+  if(_backendOnline) {
+    const r = await Api.del(`/admin/users/${uid}`);
+    if(r && r.success) {
+      users = users.filter(x => x.id!==uid); save(SK.users, users);
+      logActivity('user_deleted', `Admin deleted user: ${u.name}`, ADMIN_EMAIL);
+      toast(`User "${u.name}" deleted`,'warn');
+      renderAdminUsers(); renderAdminDashboard(); return;
+    }
+    if(r && !r.success) { toast(r.message || 'Failed to delete user','err'); return; }
+  }
+  users = users.filter(x => x.id!==uid); save(SK.users, users);
+  logActivity('user_deleted', `Admin deleted user: ${u.name}`, ADMIN_EMAIL);
+  toast(`User "${u.name}" deleted`,'warn');
+  renderAdminUsers(); renderAdminDashboard();
 }
 
-/* ── Admin Orders ── */
-async function loadAdminOrders(){
-  const res=await API.admin.getOrders();
-  if(!res.ok) return;
-  renderAdminReceipts(res.data.orders||[]);
-}
-
-function renderAdminReceipts(orders){
-  const container=$('admin-receipts-list'); if(!container) return;
-  if(!orders.length){
-    container.innerHTML=`<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">🧾</div><div style="font-weight:700;color:var(--tx1)">No orders yet</div><div style="margin-top:6px;font-size:14px">Orders appear here after checkout</div></div>`;
+/* ══════════════════════════════════════════
+   ADMIN — RECEIPTS
+══════════════════════════════════════════ */
+function renderAdminReceipts(){
+  const container = document.getElementById('admin-receipts-list');
+  if(!container) return;
+  if(!receipts.length){
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">🧾</div><div style="font-weight:700;color:var(--tx1)">No receipts yet</div><div style="margin-top:6px;font-size:14px">Receipts appear here after checkout</div></div>`;
     return;
   }
-  container.innerHTML=orders.map(r=>`
+  container.innerHTML = receipts.map(r => `
     <div class="admin-rct-row">
       <div class="rct-icon-box">🧾</div>
       <div class="admin-rct-info">
-        <div class="admin-rct-num">${r.order_ref}</div>
-        <div class="admin-rct-buyer">${r.buyer_name||'Unknown'} · ${r.buyer_email||'—'}</div>
-        <div class="admin-rct-date">${r.created_at?new Date(r.created_at).toLocaleString('en-KE'):'—'}</div>
+        <div class="admin-rct-num">#${r.id}</div>
+        <div class="admin-rct-buyer">${r.buyer} · ${r.buyerEmail}</div>
+        <div class="admin-rct-date">${r.date} at ${r.time}</div>
       </div>
-      <div class="admin-rct-total">KSh ${Number(r.total||0).toLocaleString()}</div>
+      <div class="admin-rct-total">KSh ${(r.total||0).toLocaleString()}</div>
     </div>`).join('');
 }
 
-async function adminBroadcast(){
-  const msg=prompt('Enter a broadcast message for all users:');
-  if(!msg?.trim()) return;
-  const res=await API.admin.broadcast({message:msg.trim()});
-  toast(res.ok?'Broadcast sent ✅':(res.data.error||'Failed'),res.ok?'suc':'err');
-}
-
-/* ── Admin search items inline ── */
-function renderAdminItemsFiltered(){
-  const srch=($('admin-search')?.value||'').toLowerCase();
-  const container=$('admin-items-list');
+/* ══════════════════════════════════════════
+   ADMIN — LIVE ACTIVITY FEED
+══════════════════════════════════════════ */
+async function renderAdminActivity(){
+  const container = document.getElementById('admin-activity-list');
   if(!container) return;
-  const rows=container.querySelectorAll('.admin-item-row');
-  rows.forEach(r=>{
-    const txt=r.querySelector('.admin-item-name')?.textContent.toLowerCase()||'';
-    r.style.display=(!srch||txt.includes(srch))?'':'none';
-  });
+  container.innerHTML = `<div style="text-align:center;padding:30px;color:var(--tx3)"><i class="fas fa-spinner fa-spin" style="font-size:24px"></i><div style="margin-top:10px">Loading activity…</div></div>`;
+
+  // Update KPIs
+  const el = id => document.getElementById(id);
+  if(el('act-kpi-users'))   el('act-kpi-users').textContent   = users.length;
+  if(el('act-kpi-pending')) el('act-kpi-pending').textContent = users.filter(u=>u.status==='pending').length;
+  if(el('act-kpi-items'))   el('act-kpi-items').textContent   = items.length;
+  if(el('act-kpi-orders'))  el('act-kpi-orders').textContent  = receipts.length;
+
+  const log = await SharedStore.get(SK.activity) || [];
+  if(!log.length){
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--tx3)"><div style="font-size:50px;margin-bottom:12px">📊</div><div style="font-weight:700;color:var(--tx1)">No activity yet</div><div style="margin-top:6px;font-size:14px">Actions by users across all devices will appear here</div></div>`;
+    return;
+  }
+  const typeIcons = {
+    login:'🔑', logout:'👋', register:'📝', item_posted:'📦',
+    item_approved:'✅', item_rejected:'❌', purchase:'🛒',
+    user_approved:'👤', user_rejected:'🚫', user_deleted:'🗑️',
+    admin_login:'🛡️', admin_logout:'🔓'
+  };
+  const typeColors = {
+    login:'var(--green)', logout:'var(--tx3)', register:'var(--blue)',
+    item_posted:'var(--gold)', item_approved:'var(--green)', item_rejected:'var(--red)',
+    purchase:'var(--purple)', user_approved:'var(--green)', user_rejected:'var(--red)',
+    user_deleted:'var(--red)', admin_login:'var(--gold)', admin_logout:'var(--tx3)'
+  };
+  container.innerHTML = log.map(ev => `
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:var(--r2);padding:14px 18px;display:flex;align-items:center;gap:14px;box-shadow:var(--sh0);transition:all .2s" onmouseover="this.style.borderColor='var(--g4)'" onmouseout="this.style.borderColor='var(--bdr)'">
+      <div style="width:44px;height:44px;border-radius:12px;background:rgba(0,0,0,.04);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0">${typeIcons[ev.type]||'📌'}</div>
+      <div style="flex:1;min-width:0">
+        <div style="font-weight:700;font-size:14px;color:var(--tx1)">${ev.detail}</div>
+        <div style="font-size:11px;color:var(--tx3);margin-top:3px"><span style="color:${typeColors[ev.type]||'var(--tx3)'};font-weight:700">${(ev.userEmail||'').split('@')[0]}</span> · ${ev.device} · ${ev.ts}</div>
+      </div>
+      <div style="font-size:10px;font-weight:800;padding:3px 10px;border-radius:20px;background:rgba(0,0,0,.05);color:var(--tx3);white-space:nowrap;text-transform:uppercase;letter-spacing:.5px">${(ev.type||'').replace(/_/g,' ')}</div>
+    </div>`).join('');
 }
 
-/* ════════════════════════════════════
+async function clearActivityLog(){
+  if(!confirm('Clear all activity logs? This cannot be undone.')) return;
+  await SharedStore.set(SK.activity, []);
+  toast('Activity log cleared','warn');
+  renderAdminActivity();
+}
+
+/* ══════════════════════════════════════════
    CONTACT / FAB
-════════════════════════════════════ */
-function togFab(){ $('fab-sub')?.classList.toggle('open'); }
-function openContactModal(){ $('contact-overlay')?.classList.add('open'); $('fab-sub')?.classList.remove('open'); }
-function closeContactModal(){ $('contact-overlay')?.classList.remove('open'); }
-async function submitContact(){
-  const name=$('cm-name')?.value.trim(), email=$('cm-email')?.value.trim(), msg=$('cm-msg')?.value.trim();
+══════════════════════════════════════════ */
+function togFab(){ document.getElementById('fab-sub')?.classList.toggle('open'); }
+function openContactModal(){
+  document.getElementById('contact-overlay')?.classList.add('open');
+  document.getElementById('fab-sub')?.classList.remove('open');
+}
+function closeContactModal(){ document.getElementById('contact-overlay')?.classList.remove('open'); }
+function submitContact(){
+  const name  = (document.getElementById('cm-name')?.value||'').trim();
+  const email = (document.getElementById('cm-email')?.value||'').trim();
+  const msg   = (document.getElementById('cm-msg')?.value||'').trim();
   if(!name||!email||!msg){ toast('Please fill all fields','err'); return; }
-  toast('Message sent! We\'ll get back to you soon 📬','suc');
+  toast("Message sent! We'll get back to you soon 📬",'suc');
   closeContactModal();
-  ['cm-name','cm-email','cm-msg'].forEach(id=>{ const el=$(id); if(el) el.value=''; });
+  ['cm-name','cm-email','cm-msg'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════
    SCROLL TOP
-════════════════════════════════════ */
-window.addEventListener('scroll',()=>{
-  $('sc-top')?.classList.toggle('vis',window.scrollY>400);
+══════════════════════════════════════════ */
+window.addEventListener('scroll', () => {
+  const btn = document.getElementById('sc-top');
+  if(btn) btn.classList.toggle('vis', window.scrollY > 400);
 });
 
-/* ════════════════════════════════════
-   BOOT
-════════════════════════════════════ */
-window.addEventListener('DOMContentLoaded', initPage);
+window.onload = initPage;
 </script>
 </body>
 </html>
